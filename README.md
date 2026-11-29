@@ -318,13 +318,14 @@ Key research papers, benchmarks, and surveys on AI agents.
 
 ### 📊 Benchmarks
 
-| Name                                                                  | Stars                                                                     | Description                                                                                            |
-| --------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| [ToolBench](https://github.com/OpenBMB/ToolBench)                     | ![](https://img.shields.io/github/stars/OpenBMB/ToolBench)                | Benchmark for tool learning                                                                            |
-| [SOTOPIA-π](https://github.com/sotopia-lab/sotopia-pi)                | ![](https://img.shields.io/github/stars/sotopia-lab/sotopia-pi)           | Social intelligence benchmark for multi-agent systems                                                  |
-| [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) | ![](https://img.shields.io/github/stars/WhymustIhaveaname/PerspectiveGap) | Benchmark for writing orchestration prompts in multi-agent systems, 110 scenarios across 10 topologies |
-| [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)                | ![](https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench)           | Live-web browser-agent benchmark with 283 tasks across 163 real websites                               |
-| [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot)           | ![](https://img.shields.io/github/stars/AutoResearch-Factory/SciPIvot)    | Benchmark of 248 research-judgment calls from real research projects                                   |
+| Name                                                                   | Stars                                                                     | Description                                                                                            |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | ![](https://img.shields.io/github/stars/molly554/whiteboard-ai-tutor)     | Maintainer-published benchmark of structured whiteboard explanations and drawings                      |
+| [ToolBench](https://github.com/OpenBMB/ToolBench)                      | ![](https://img.shields.io/github/stars/OpenBMB/ToolBench)                | Benchmark for tool learning                                                                            |
+| [SOTOPIA-π](https://github.com/sotopia-lab/sotopia-pi)                 | ![](https://img.shields.io/github/stars/sotopia-lab/sotopia-pi)           | Social intelligence benchmark for multi-agent systems                                                  |
+| [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap)  | ![](https://img.shields.io/github/stars/WhymustIhaveaname/PerspectiveGap) | Benchmark for writing orchestration prompts in multi-agent systems, 110 scenarios across 10 topologies |
+| [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)                 | ![](https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench)           | Live-web browser-agent benchmark with 283 tasks across 163 real websites                               |
+| [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot)            | ![](https://img.shields.io/github/stars/AutoResearch-Factory/SciPIvot)    | Benchmark of 248 research-judgment calls from real research projects                                   |
 
 ---
 
