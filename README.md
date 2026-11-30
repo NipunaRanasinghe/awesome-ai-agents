@@ -140,6 +140,7 @@ Agents designed for specific tasks or industries.
 | [omk](https://github.com/dmae97/omk)                                  | ![](https://img.shields.io/github/stars/dmae97/omk)                         | Multi-agent coding CLI that switches models mid-session and gates goals on tests |
 | [Aster](https://github.com/Zfinix/aster)                              | ![](https://img.shields.io/github/stars/Zfinix/aster)                       | Open-source agent harness for software engineering work                          |
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own git worktree  |
+| [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
 
 ### 🔬 Research Agents
 
