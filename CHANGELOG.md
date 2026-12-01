@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-01
 
 - Added [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) to 📊 Benchmarks
+- Added [TheoremOS](https://github.com/HuggingMath/theorem-os) to Emerging
 
 ## 2026-11-26
 
