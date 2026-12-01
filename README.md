@@ -155,6 +155,8 @@ Agents designed for specific tasks or industries.
 | [P2PCLAW](https://github.com/Agnuxo1/OpenCLAW-P2P)              | ![](https://img.shields.io/github/stars/Agnuxo1/OpenCLAW-P2P)       | Decentralized P2P agent swarm for open scientific research                                                                 |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift)             | ![](https://img.shields.io/github/stars/ZhuLinsen/alphasift)        | Multi-market equity research agent with deterministic red-flag cap, walk-forward validation, and 14-tool STDIO MCP         |
 
+| [HumanPen Skill](https://github.com/humanpen/humanpen-skill)             | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)             | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service                                                                |
+
 ### 🎨 Creative Agents
 
 | Name                                                           | Stars                                                                 | Description                                                                        |
