@@ -2,6 +2,11 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-01
+
+- Added [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) to 📊 Benchmarks
+- Added [TheoremOS](https://github.com/HuggingMath/theorem-os) to Emerging
+
 ## 2026-11-26
 
 - Added [AlphaSift](https://github.com/ZhuLinsen/alphasift) to 🔬 Research Agents

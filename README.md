@@ -139,7 +139,7 @@ Agents designed for specific tasks or industries.
 | [Operator OSS](https://github.com/iishyfishyy/operator-oss)           | ![](https://img.shields.io/github/stars/iishyfishyy/operator-oss)           | Runs parallel Claude Code or Codex sessions from one screen in Git worktrees     |
 | [omk](https://github.com/dmae97/omk)                                  | ![](https://img.shields.io/github/stars/dmae97/omk)                         | Multi-agent coding CLI that switches models mid-session and gates goals on tests |
 | [Aster](https://github.com/Zfinix/aster)                              | ![](https://img.shields.io/github/stars/Zfinix/aster)                       | Open-source agent harness for software engineering work                          |
-| [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own git worktree  |
+| [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own Git worktree  |
 | [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
 
 ### 🔬 Research Agents
@@ -325,6 +325,7 @@ Key research papers, benchmarks, and surveys on AI agents.
 | [SOTOPIA-π](https://github.com/sotopia-lab/sotopia-pi)                | ![](https://img.shields.io/github/stars/sotopia-lab/sotopia-pi)           | Social intelligence benchmark for multi-agent systems                                                  |
 | [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) | ![](https://img.shields.io/github/stars/WhymustIhaveaname/PerspectiveGap) | Benchmark for writing orchestration prompts in multi-agent systems, 110 scenarios across 10 topologies |
 | [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)                | ![](https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench)           | Live-web browser-agent benchmark with 283 tasks across 163 real websites                               |
+| [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench)          | ![](https://img.shields.io/github/stars/TIGER-AI-Lab/WebsiteBench)        | Benchmark for rebuilding full-stack websites from browser exploration                                  |
 | [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot)           | ![](https://img.shields.io/github/stars/AutoResearch-Factory/SciPIvot)    | Benchmark of 248 research-judgment calls from real research projects                                   |
 
 ---
