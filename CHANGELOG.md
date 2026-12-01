@@ -2,6 +2,64 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-11-26
+
+- Added [AlphaSift](https://github.com/ZhuLinsen/alphasift) to 🔬 Research Agents
+
+## 2026-11-25
+
+- Added [ANKITA](https://github.com/akyourowngames/A.N.K.I.T.A) to Emerging
+
+## 2026-11-24
+
+- Added [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) to 🌐 Web & Computer Use Agents
+
+## 2026-11-23
+
+- Added [YouTube MCP](https://github.com/tubeagentkit/youtube-mcp) to Emerging
+- Added [EvalShift](https://github.com/evalshift/evalshift-cli) to Emerging
+- Added [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) to Emerging
+- Added [Sillage](https://github.com/MarlBurroW/sillage) to Emerging
+
+## 2026-11-21
+
+- Added [Oh My Android](https://github.com/ateymoori/oh-my-android) to 🌐 Web & Computer Use Agents
+
+## 2026-11-20
+
+- Added [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot) to 📊 Benchmarks
+- Added [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) to 🔒 Security & Governance
+
+## 2026-11-19
+
+- Added [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) to Emerging
+
+## 2026-11-18
+
+- Added [Agent Substrate](https://github.com/agent-substrate/substrate) to 🚀 Deployment
+
+## 2026-11-17
+
+- Added [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) to 💻 Coding Agents
+
+## 2026-11-16
+
+- Added [Breatic](https://github.com/orime-org/breatic) to Emerging
+
+## 2026-11-12
+
+- Added [deja-vu](https://github.com/vshulcz/deja-vu) to 🧠 Memory
+
+## 2026-11-09
+
+- Added [Aident Loadout](https://github.com/Aident-AI/aident-skill) to Emerging
+- Added [Cloud Alter Ego](https://github.com/SebastiaanBoon/cloud-alter-ego) to Emerging
+
+## 2026-11-08
+
+- Added [BAXY](https://github.com/REDSOULTM/BAXY) to Emerging
+- Added [SUNGLASSES](https://github.com/sunglasses-dev/sunglasses) to Emerging
+
 ## 2026-11-04
 
 - Added [Codeman](https://github.com/Ark0N/Codeman) to 💻 Coding Agents
