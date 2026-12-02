@@ -2,6 +2,17 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-02
+
+- Removed AutoNumerics from Emerging
+- Removed CAJAL from Emerging
+- Removed Hivemoot Colony from Emerging
+- Removed OIXA Protocol from Emerging
+- Removed OpenClaw Monitor from Emerging
+- Removed P2PCLAW
+- Removed Polaxis from Emerging
+- Removed Summoner from Emerging
+
 ## 2026-12-01
 
 - Added [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) to 📊 Benchmarks
