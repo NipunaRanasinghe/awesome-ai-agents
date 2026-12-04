@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-04
 
 - Added [HumanPen Skill](https://github.com/humanpen/humanpen-skill) to 🔬 Research Agents
+- Added [Proofline](https://github.com/Optitransfer/proofline) to Emerging
 
 ## 2026-12-02
 
