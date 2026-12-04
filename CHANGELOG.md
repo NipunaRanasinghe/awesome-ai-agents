@@ -8,6 +8,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Proofline](https://github.com/Optitransfer/proofline) to Emerging
 - Added [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) to Emerging
 - Added [Off Grid AI browser extension](https://github.com/off-grid-ai/browser-extension) to Emerging
+- Added [YouTube Transcripts API](https://github.com/johnisanerd/Apify-Youtube-Transcripts-API) to Emerging
 
 ## 2026-12-02
 
