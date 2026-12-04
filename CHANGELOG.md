@@ -7,6 +7,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [HumanPen Skill](https://github.com/humanpen/humanpen-skill) to 🔬 Research Agents
 - Added [Proofline](https://github.com/Optitransfer/proofline) to Emerging
 - Added [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) to Emerging
+- Added [Off Grid AI browser extension](https://github.com/off-grid-ai/browser-extension) to Emerging
 
 ## 2026-12-02
 
