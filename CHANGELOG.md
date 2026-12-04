@@ -9,6 +9,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) to Emerging
 - Added [Off Grid AI browser extension](https://github.com/off-grid-ai/browser-extension) to Emerging
 - Added [YouTube Transcripts API](https://github.com/johnisanerd/Apify-Youtube-Transcripts-API) to Emerging
+- Added [Social Fetch](https://github.com/social-freak-ltd/socialfetch-mcp) to Emerging
 
 ## 2026-12-02
 
