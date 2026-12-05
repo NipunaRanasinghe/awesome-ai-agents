@@ -158,11 +158,12 @@ Agents designed for specific tasks or industries.
 
 ### 🎨 Creative Agents
 
-| Name                                                           | Stars                                                                 | Description                                                                        |
-| -------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| [ShortGPT](https://github.com/RayVentura/ShortGPT)             | ![](https://img.shields.io/github/stars/RayVentura/ShortGPT)          | Short-form video generation agent                                                  |
-| [AI-town](https://github.com/a16z-infra/ai-town)               | ![](https://img.shields.io/github/stars/a16z-infra/ai-town)           | Virtual world simulation with AI agents                                            |
-| [NotFair](https://github.com/nowork-studio/notfair-plugin)     | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin) | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads management  |
+| Name                                                                 | Stars                                                                 | Description                                                                                                       |
+| -------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| [ShortGPT](https://github.com/RayVentura/ShortGPT)                   | ![](https://img.shields.io/github/stars/RayVentura/ShortGPT)          | Short-form video generation agent                                                                                 |
+| [AI-town](https://github.com/a16z-infra/ai-town)                     | ![](https://img.shields.io/github/stars/a16z-infra/ai-town)           | Virtual world simulation with AI agents                                                                           |
+| [NotFair](https://github.com/nowork-studio/notfair-plugin)           | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin) | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads management                                 |
+| [Kling AI MCP Plugin](https://github.com/klingai-tech/claude-plugin) | ![](https://img.shields.io/github/stars/klingai-tech/claude-plugin)   | Official Kling AI OAuth 2.1 remote MCP server and agent skills for video, image, and character Element generation |
 
 ### 🌐 Web & Computer Use Agents
 
