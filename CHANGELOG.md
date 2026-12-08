@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-08
+
+- Added [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk) to 🚀 Deployment
+
 ## 2026-12-04
 
 - Added [HumanPen Skill](https://github.com/humanpen/humanpen-skill) to 🔬 Research Agents
