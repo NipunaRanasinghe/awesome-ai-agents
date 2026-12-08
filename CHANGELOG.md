@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-08
 
 - Added [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk) to 🚀 Deployment
+- Added [Keenable MCP](https://github.com/keenableai/keenable-mcp) to Emerging
 
 ## 2026-12-04
 
