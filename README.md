@@ -267,6 +267,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Agent Barn](https://github.com/aai-labs/agent-barn)            | ![](https://img.shields.io/github/stars/aai-labs/agent-barn)       | Control plane for AI agent teams on your own Kubernetes cluster (Helm)                            |
 | [Warren](https://github.com/jayminwest/warren)                  | ![](https://img.shields.io/github/stars/jayminwest/warren)         | Runs coding agents with isolation, lifecycle management, spend limits, recovery, and Git delivery |
 | [Agent Substrate](https://github.com/agent-substrate/substrate) | ![](https://img.shields.io/github/stars/agent-substrate/substrate) | Kubernetes runtime that runs agents in gVisor or microVM sandboxes and suspends idle ones         |
+| [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk)       | ![](https://img.shields.io/github/stars/buddy/sandbox-sdk)         | TypeScript SDK that creates isolated Ubuntu sandboxes in the Buddy.Works cloud and runs commands  |
 
 ### 🔒 Security & Governance
 
