@@ -136,6 +136,7 @@ Agents designed for specific tasks or industries.
 | [Aster](https://github.com/Zfinix/aster)                              | ![](https://img.shields.io/github/stars/Zfinix/aster)                       | Open-source agent harness for software engineering work                          |
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own Git worktree  |
 | [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
+| [Cowork](https://github.com/slashman413/cowork)                       | ![](https://img.shields.io/github/stars/slashman413/cowork)                 | Self-hosted MCP task queue, scheduler, and multi-agent orchestrator              |
 
 ### 🔬 Research Agents
 
