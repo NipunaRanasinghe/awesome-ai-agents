@@ -10,7 +10,7 @@
 
 <!-- description -->
 
-_Autonomous software systems that use AI models to plan and take actions._<br>
+_A curated list of frameworks, tools, and resources for building and deploying AI agents._<br>
 Every entry shows real use beyond its author. Newer projects start in the Emerging list and are moved up or removed each month. Links are checked daily.
 
 <p>
