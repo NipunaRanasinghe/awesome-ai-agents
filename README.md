@@ -10,7 +10,8 @@
 
 <!-- description -->
 
-_Autonomous software systems that use AI models to plan and take actions._
+_Autonomous software systems that use AI models to plan and take actions._<br>
+Every entry shows real use beyond its author. Newer projects start in the Emerging list and are moved up or removed each month. Links are checked daily.
 
 <p>
   <a href="https://nipunaranasinghe.github.io/awesome-ai-agents/"><img src="https://img.shields.io/badge/Browse_the_list_as_a_website-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" height="40" alt="Browse the list as a website"></a>&nbsp;&nbsp;<a href="CHANGELOG.md"><img src="https://img.shields.io/badge/What%27s_new-Changelog-0a7bbc?style=for-the-badge&logo=keepachangelog&logoColor=white" height="40" alt="What's new — Changelog"></a>
