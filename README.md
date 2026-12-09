@@ -6,23 +6,18 @@
 
 # [![Awesome AI Agents](resources/images/image.jpg)](https://nipunaranasinghe.github.io/awesome-ai-agents/)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Lint](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/lint.yml?branch=main&label=lint)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/lint.yml) [![Links](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/links.yml?branch=main&label=links)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/links.yml) [![Last commit](https://img.shields.io/github/last-commit/NipunaRanasinghe/awesome-ai-agents?label=updated)](https://github.com/NipunaRanasinghe/awesome-ai-agents/commits/main) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 <!-- description -->
 
-_Autonomous software systems that use AI models to plan and take actions._
+A curated list of frameworks, tools, and resources for building and deploying AI agents.
 
 <p>
-  <a href="https://nipunaranasinghe.github.io/awesome-ai-agents/"><img src="https://img.shields.io/badge/Browse_the_list_as_a_website-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" height="40" alt="Browse the list as a website"></a>&nbsp;&nbsp;<a href="CHANGELOG.md"><img src="https://img.shields.io/badge/What%27s_new-Changelog-0a7bbc?style=for-the-badge&logo=keepachangelog&logoColor=white" height="40" alt="What's new — Changelog"></a>
+  <a href="https://nipunaranasinghe.github.io/awesome-ai-agents/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md"><b>📜 What's new</b></a> &nbsp;·&nbsp;
+  <a href="EMERGING.md"><b>🌱 Emerging</b></a> &nbsp;·&nbsp;
+  <a href="CONTRIBUTING.md"><b>➕ Add your project</b></a>
 </p>
-
-<!-- contributors -->
-
-<a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Built_by_the_community-Add_your_project-8250df?style=for-the-badge&logo=github&logoColor=white" height="40" alt="Built by the community — Add your project"></a>
-
-<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=16" alt="Contributors">
-</a>
 
 </div>
 
@@ -114,31 +109,33 @@ Agents designed for specific tasks or industries.
 
 ### 💻 Coding Agents
 
-| Name                                                         | Stars                                                              | Description                                                                      |
-| ------------------------------------------------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| [SWE-agent](https://github.com/SWE-agent/SWE-agent)          | ![](https://img.shields.io/github/stars/SWE-agent/SWE-agent)       | AI agent for software engineering tasks                                          |
-| [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot)       | ![](https://img.shields.io/github/stars/Pythagora-io/gpt-pilot)    | Assists in writing and debugging code                                            |
-| [OpenHands](https://github.com/OpenHands/OpenHands)          | ![](https://img.shields.io/github/stars/OpenHands/OpenHands)       | Open-source AI software development agents (formerly OpenDevin)                  |
-| [Devika](https://github.com/stitionai/devika)                | ![](https://img.shields.io/github/stars/stitionai/devika)          | Agentic AI Software Engineer that writes code from natural instructions          |
-| [Aider](https://github.com/Aider-AI/aider)                   | ![](https://img.shields.io/github/stars/Aider-AI/aider)            | AI pair programming in terminal                                                  |
-| [Plandex](https://github.com/plandex-ai/plandex)             | ![](https://img.shields.io/github/stars/plandex-ai/plandex)        | AI coding engine for complex projects                                            |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli)    | ![](https://img.shields.io/github/stars/google-gemini/gemini-cli)  | Open-source AI agent bringing Gemini to the terminal with MCP support            |
-| [AgenticSeek](https://github.com/Fosowl/agenticSeek)         | ![](https://img.shields.io/github/stars/Fosowl/agenticSeek)        | Fully local autonomous agent that browses web and codes without APIs             |
-| [Cline](https://github.com/cline/cline)                      | ![](https://img.shields.io/github/stars/cline/cline)               | Autonomous coding agent in VS Code with MCP, browser use, and terminal           |
-| [Goose](https://github.com/aaif-goose/goose)                 | ![](https://img.shields.io/github/stars/aaif-goose/goose)          | Open-source extensible AI agent by Block for engineering tasks                   |
-| [bolt.diy](https://github.com/stackblitz-labs/bolt.diy)      | ![](https://img.shields.io/github/stars/stackblitz-labs/bolt.diy)  | AI-powered full-stack web development in the browser with 19+ LLMs               |
-| [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) | ![](https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent) | Local-first CLI and TUI coding agent, open-weight models, 56 tools, MCP          |
-| [Orbi](https://github.com/orbi-build/orbi)                   | ![](https://img.shields.io/github/stars/orbi-build/orbi)           | Takes a labeled GitHub issue to a reviewed PR and a tagged release               |
-| [Octomind](https://github.com/muvon/octomind)                | ![](https://img.shields.io/github/stars/muvon/octomind)            | CLI coding agent with MCP tools, multiple providers, and daemon mode             |
-| [5dive](https://github.com/5dive-ai/5dive)                   | ![](https://img.shields.io/github/stars/5dive-ai/5dive)            | Self-hosted team of coding agents with an org chart and shared backlog           |
-| [Benzi](https://github.com/oooscoos/Benzi)                   | ![](https://img.shields.io/github/stars/oooscoos/Benzi)            | Compiles a codebase into a queryable index so coding agents read less raw source |
-| [3code](https://github.com/capocasa/3code)                   | ![](https://img.shields.io/github/stars/capocasa/3code)            | Coding agent designed to keep model costs low                                    |
-| [Sno Station](https://github.com/sno-ai/sno-station)         | ![](https://img.shields.io/github/stars/sno-ai/sno-station)        | Runs Codex, Claude Code and Cursor as one team, with handoff at usage limits     |
-| [Codeman](https://github.com/Ark0N/Codeman)                  | ![](https://img.shields.io/github/stars/Ark0N/Codeman)             | Self-hosted control panel for running Claude Code, Codex and other coding agents |
-| [Albatross](https://github.com/morganlinton/Albatross)       | ![](https://img.shields.io/github/stars/morganlinton/Albatross)    | Terminal coding agent with transparent routing across local and hosted models    |
-| [Operator OSS](https://github.com/iishyfishyy/operator-oss)  | ![](https://img.shields.io/github/stars/iishyfishyy/operator-oss)  | Runs parallel Claude Code or Codex sessions from one screen in Git worktrees     |
-| [omk](https://github.com/dmae97/omk)                         | ![](https://img.shields.io/github/stars/dmae97/omk)                | Multi-agent coding CLI that switches models mid-session and gates goals on tests |
-| [Aster](https://github.com/Zfinix/aster)                     | ![](https://img.shields.io/github/stars/Zfinix/aster)              | Open-source agent harness for software engineering work                          |
+| Name                                                                  | Stars                                                                       | Description                                                                      |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| [SWE-agent](https://github.com/SWE-agent/SWE-agent)                   | ![](https://img.shields.io/github/stars/SWE-agent/SWE-agent)                | AI agent for software engineering tasks                                          |
+| [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot)                | ![](https://img.shields.io/github/stars/Pythagora-io/gpt-pilot)             | Assists in writing and debugging code                                            |
+| [OpenHands](https://github.com/OpenHands/OpenHands)                   | ![](https://img.shields.io/github/stars/OpenHands/OpenHands)                | Open-source AI software development agents (formerly OpenDevin)                  |
+| [Devika](https://github.com/stitionai/devika)                         | ![](https://img.shields.io/github/stars/stitionai/devika)                   | Agentic AI Software Engineer that writes code from natural instructions          |
+| [Aider](https://github.com/Aider-AI/aider)                            | ![](https://img.shields.io/github/stars/Aider-AI/aider)                     | AI pair programming in terminal                                                  |
+| [Plandex](https://github.com/plandex-ai/plandex)                      | ![](https://img.shields.io/github/stars/plandex-ai/plandex)                 | AI coding engine for complex projects                                            |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli)             | ![](https://img.shields.io/github/stars/google-gemini/gemini-cli)           | Open-source AI agent bringing Gemini to the terminal with MCP support            |
+| [AgenticSeek](https://github.com/Fosowl/agenticSeek)                  | ![](https://img.shields.io/github/stars/Fosowl/agenticSeek)                 | Fully local autonomous agent that browses web and codes without APIs             |
+| [Cline](https://github.com/cline/cline)                               | ![](https://img.shields.io/github/stars/cline/cline)                        | Autonomous coding agent in VS Code with MCP, browser use, and terminal           |
+| [Goose](https://github.com/aaif-goose/goose)                          | ![](https://img.shields.io/github/stars/aaif-goose/goose)                   | Open-source extensible AI agent by Block for engineering tasks                   |
+| [bolt.diy](https://github.com/stackblitz-labs/bolt.diy)               | ![](https://img.shields.io/github/stars/stackblitz-labs/bolt.diy)           | AI-powered full-stack web development in the browser with 19+ LLMs               |
+| [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)          | ![](https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent)          | Local-first CLI and TUI coding agent, open-weight models, 56 tools, MCP          |
+| [Orbi](https://github.com/orbi-build/orbi)                            | ![](https://img.shields.io/github/stars/orbi-build/orbi)                    | Takes a labeled GitHub issue to a reviewed PR and a tagged release               |
+| [Octomind](https://github.com/muvon/octomind)                         | ![](https://img.shields.io/github/stars/muvon/octomind)                     | CLI coding agent with MCP tools, multiple providers, and daemon mode             |
+| [5dive](https://github.com/5dive-ai/5dive)                            | ![](https://img.shields.io/github/stars/5dive-ai/5dive)                     | Self-hosted team of coding agents with an org chart and shared backlog           |
+| [Benzi](https://github.com/oooscoos/Benzi)                            | ![](https://img.shields.io/github/stars/oooscoos/Benzi)                     | Compiles a codebase into a queryable index so coding agents read less raw source |
+| [3code](https://github.com/capocasa/3code)                            | ![](https://img.shields.io/github/stars/capocasa/3code)                     | Coding agent designed to keep model costs low                                    |
+| [Sno Station](https://github.com/sno-ai/sno-station)                  | ![](https://img.shields.io/github/stars/sno-ai/sno-station)                 | Runs Codex, Claude Code and Cursor as one team, with handoff at usage limits     |
+| [Codeman](https://github.com/Ark0N/Codeman)                           | ![](https://img.shields.io/github/stars/Ark0N/Codeman)                      | Self-hosted control panel for running Claude Code, Codex and other coding agents |
+| [Albatross](https://github.com/morganlinton/Albatross)                | ![](https://img.shields.io/github/stars/morganlinton/Albatross)             | Terminal coding agent with transparent routing across local and hosted models    |
+| [Operator OSS](https://github.com/iishyfishyy/operator-oss)           | ![](https://img.shields.io/github/stars/iishyfishyy/operator-oss)           | Runs parallel Claude Code or Codex sessions from one screen in Git worktrees     |
+| [omk](https://github.com/dmae97/omk)                                  | ![](https://img.shields.io/github/stars/dmae97/omk)                         | Multi-agent coding CLI that switches models mid-session and gates goals on tests |
+| [Aster](https://github.com/Zfinix/aster)                              | ![](https://img.shields.io/github/stars/Zfinix/aster)                       | Open-source agent harness for software engineering work                          |
+| [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own Git worktree  |
+| [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
 
 ### 🔬 Research Agents
 
@@ -150,7 +147,9 @@ Agents designed for specific tasks or industries.
 | [DeerFlow](https://github.com/bytedance/deer-flow)              | ![](https://img.shields.io/github/stars/bytedance/deer-flow)        | Framework for deep research with web search and Python execution                                                           |
 | [Agon](https://github.com/AutoResearch-Factory/Agon)            | ![](https://img.shields.io/github/stars/AutoResearch-Factory/Agon)  | Prompt Economy orchestrator: reusable scientist/coder/auditor loops instead of per-task prompts, 18 roles, 10+ disciplines |
 | [Caesar](https://github.com/jasonzliang/caesar-agent)           | ![](https://img.shields.io/github/stars/jasonzliang/caesar-agent)   | Builds a knowledge graph while exploring the web, then refines drafts via adversarial synthesis                            |
-| [P2PCLAW](https://github.com/Agnuxo1/OpenCLAW-P2P)              | ![](https://img.shields.io/github/stars/Agnuxo1/OpenCLAW-P2P)       | Decentralized P2P agent swarm for open scientific research                                                                 |
+| [AlphaSift](https://github.com/ZhuLinsen/alphasift)             | ![](https://img.shields.io/github/stars/ZhuLinsen/alphasift)        | Multi-market equity research agent with deterministic red-flag cap, walk-forward validation, and 14-tool STDIO MCP         |
+
+| [HumanPen Skill](https://github.com/humanpen/humanpen-skill)             | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)             | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service                                                                |
 
 ### 🎨 Creative Agents
 
@@ -177,6 +176,9 @@ Agents designed for specific tasks or industries.
 | [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop)           | ![](https://img.shields.io/github/stars/bytedance/UI-TARS-desktop)        | GUI agent by ByteDance that controls desktop and browser via natural language, built on the UI-TARS vision model |
 | [agent-qa](https://github.com/vostride/agent-qa)                          | ![](https://img.shields.io/github/stars/vostride/agent-qa)                | Self-improving QA agent for natural-language web and mobile tests                                                |
 | [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | ![](https://img.shields.io/github/stars/onehumanbeing/esp32-iphone-agent) | Lets a vision model operate a real iPhone through a $7 ESP32 using AirPlay and USB HID                           |
+| [Oh My Android](https://github.com/ateymoori/oh-my-android)               | ![](https://img.shields.io/github/stars/ateymoori/oh-my-android)          | macOS app that runs the Android Emulator and exposes it to AI agents through a built-in MCP server               |
+| [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | ![](https://img.shields.io/github/stars/firecrawl/firecrawl-mcp-server)   | Official Firecrawl MCP server for web search, scraping and crawling                                              |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot)                 | ![](https://img.shields.io/github/stars/milind-soni/OpenMausBot)          | Self-hosted chat app of AI bots, each a local Claude Code or Codex agent with its own cloud computer             |
 
 ### 🗣️ Programming Language Agents
 
@@ -225,6 +227,7 @@ Tools and systems for managing AI agents.
 | [Screenpipe](https://github.com/screenpipe/screenpipe)                 | ![](https://img.shields.io/github/stars/screenpipe/screenpipe)           | Source-available screen/audio history for agents via MCP and a local API                |
 | [Busabase](https://github.com/busabase/busabase)                       | ![](https://img.shields.io/github/stars/busabase/busabase)               | Open-source agent workspace with auditable, permission-aware ChangeRequests             |
 | [SuperLocalMemory](https://github.com/qualixar/superlocalmemory)       | ![](https://img.shields.io/github/stars/qualixar/superlocalmemory)       | Local-first governed memory shared across Claude Code, Codex, Cursor and any MCP client |
+| [deja-vu](https://github.com/vshulcz/deja-vu)                          | ![](https://img.shields.io/github/stars/vshulcz/deja-vu)                 | Local cross-session memory, search, file recovery, and MCP server for 43 coding agents  |
 
 ### 📊 Evaluation
 
@@ -254,12 +257,14 @@ Tracing, monitoring, and debugging tools for agents in production.
 
 ### 🚀 Deployment
 
-| Name                                                 | Stars                                                            | Description                                                                                       |
-| ---------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [E2B](https://github.com/e2b-dev/E2B)                | ![](https://img.shields.io/github/stars/e2b-dev/E2B)             | Secure sandboxed environments for agents                                                          |
-| [Modal](https://github.com/modal-labs/modal-client)  | ![](https://img.shields.io/github/stars/modal-labs/modal-client) | Serverless runtime for AI workloads                                                               |
-| [Agent Barn](https://github.com/aai-labs/agent-barn) | ![](https://img.shields.io/github/stars/aai-labs/agent-barn)     | Control plane for AI agent teams on your own Kubernetes cluster (Helm)                            |
-| [Warren](https://github.com/jayminwest/warren)       | ![](https://img.shields.io/github/stars/jayminwest/warren)       | Runs coding agents with isolation, lifecycle management, spend limits, recovery, and Git delivery |
+| Name                                                            | Stars                                                              | Description                                                                                       |
+| --------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| [E2B](https://github.com/e2b-dev/E2B)                           | ![](https://img.shields.io/github/stars/e2b-dev/E2B)               | Secure sandboxed environments for agents                                                          |
+| [Modal](https://github.com/modal-labs/modal-client)             | ![](https://img.shields.io/github/stars/modal-labs/modal-client)   | Serverless runtime for AI workloads                                                               |
+| [Agent Barn](https://github.com/aai-labs/agent-barn)            | ![](https://img.shields.io/github/stars/aai-labs/agent-barn)       | Control plane for AI agent teams on your own Kubernetes cluster (Helm)                            |
+| [Warren](https://github.com/jayminwest/warren)                  | ![](https://img.shields.io/github/stars/jayminwest/warren)         | Runs coding agents with isolation, lifecycle management, spend limits, recovery, and Git delivery |
+| [Agent Substrate](https://github.com/agent-substrate/substrate) | ![](https://img.shields.io/github/stars/agent-substrate/substrate) | Kubernetes runtime that runs agents in gVisor or microVM sandboxes and suspends idle ones         |
+| [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk)       | ![](https://img.shields.io/github/stars/buddy/sandbox-sdk)         | TypeScript SDK that creates isolated Ubuntu sandboxes in the Buddy.Works cloud and runs commands  |
 
 ### 🔒 Security & Governance
 
@@ -276,6 +281,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Little Canary](https://github.com/hermes-labs-ai/little-canary)                  | ![](https://img.shields.io/github/stars/hermes-labs-ai/little-canary)       | Sacrificial-canary prompt-injection preflight (block / flag / pass)                        |
 | [AffixIO](https://github.com/AffixIO/SDK)                                         | ![](https://img.shields.io/github/stars/AffixIO/SDK)                        | Policy gate for agent tool calls with signed allow or deny decisions, verified offline     |
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                 | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                  | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
+| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)              | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)        | Local payment runtime for agents with owner-set spending limits and per-command approval   |
 
 ### 🔌 Protocols
 
@@ -307,6 +313,8 @@ Key research papers, benchmarks, and surveys on AI agents.
 | OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents | [arXiv](https://arxiv.org/abs/2504.16918) | Four-agent pipeline with bandit scheduling turns optimization problems into solver code                         |
 | Training Agents to Evolve with Their Harness (HAT)                      | [arXiv](https://arxiv.org/abs/2608.15763) | Harness-aware training for a live-commerce agent, with evaluation on changing skills, tools, prompts, and hooks |
 | The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses   | [SSRN](https://ssrn.com/abstract=7186738) | Control strategies, agentic RL, termination and recovery, skills, and harnesses around the agent loop           |
+| AgonAlpha: Autonomous Alpha Discovery                                   | [arXiv](https://arxiv.org/abs/2608.11250) | Alpha-mining agents with an adversarial reviewer that re-runs and can veto results                              |
+| AutoSR: Automatic Symbolic Regression by Searching Research States      | [arXiv](https://arxiv.org/abs/2608.16876) | Proposer and reviewer agents that search research states for symbolic regression                                |
 
 ### 📊 Benchmarks
 
@@ -316,6 +324,8 @@ Key research papers, benchmarks, and surveys on AI agents.
 | [SOTOPIA-π](https://github.com/sotopia-lab/sotopia-pi)                | ![](https://img.shields.io/github/stars/sotopia-lab/sotopia-pi)           | Social intelligence benchmark for multi-agent systems                                                  |
 | [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) | ![](https://img.shields.io/github/stars/WhymustIhaveaname/PerspectiveGap) | Benchmark for writing orchestration prompts in multi-agent systems, 110 scenarios across 10 topologies |
 | [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)                | ![](https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench)           | Live-web browser-agent benchmark with 283 tasks across 163 real websites                               |
+| [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench)          | ![](https://img.shields.io/github/stars/TIGER-AI-Lab/WebsiteBench)        | Benchmark for rebuilding full-stack websites from browser exploration                                  |
+| [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot)           | ![](https://img.shields.io/github/stars/AutoResearch-Factory/SciPIvot)    | Benchmark of 248 research-judgment calls from real research projects                                   |
 
 ---
 
@@ -353,6 +363,10 @@ Your contributions are welcome! Here's how to get started:
 - Submit a pull request with a clear description of your changes.
 
 For more details, see the [CONTRIBUTING.md](CONTRIBUTING.md) guide. Newer projects that don't yet meet the adoption bar can go in [EMERGING.md](EMERGING.md).
+
+<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=16" alt="Contributors">
+</a>
 
 ## Footnotes
 
