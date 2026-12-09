@@ -6,6 +6,7 @@ Entries added to or removed from the list, generated automatically from README a
 
 - Added [OpenMausBot](https://github.com/milind-soni/OpenMausBot) to 🌐 Web & Computer Use Agents
 - Added [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) to 🎨 Creative Agents
+- Added [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) to Emerging
 
 ## 2026-12-08
 
