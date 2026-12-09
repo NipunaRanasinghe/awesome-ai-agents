@@ -347,6 +347,7 @@ Join the conversation and stay updated on AI agent developments.
 | Name                        | Link                                                | Description                 |
 | --------------------------- | --------------------------------------------------- | --------------------------- |
 | The Batch (DeepLearning.AI) | [Subscribe](https://www.deeplearning.ai/the-batch/) | Weekly AI industry insights |
+| Agents Finance              | [Subscribe](https://agentsfinance.io/)              | AI agents in accounting, finance and ERP: real cases and practical guides (EN/ES) |
 
 ---
 
