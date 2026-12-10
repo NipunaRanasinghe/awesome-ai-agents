@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-10
 
 - Added [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) to Emerging
+- Added [Frink](https://github.com/benord-labs/frink) to 💻 Coding Agents
 
 ## 2026-12-09
 
