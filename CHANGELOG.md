@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-10
+
+- Added [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) to Emerging
+
 ## 2026-12-09
 
 - Added [OpenMausBot](https://github.com/milind-soni/OpenMausBot) to 🌐 Web & Computer Use Agents
