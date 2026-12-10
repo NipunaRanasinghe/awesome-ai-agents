@@ -2,6 +2,107 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-10
+
+- Added [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) to Emerging
+- Added [Frink](https://github.com/benord-labs/frink) to 💻 Coding Agents
+- Added [swrm](https://github.com/surlymochan/swrm) to Emerging
+
+## 2026-12-09
+
+- Added [OpenMausBot](https://github.com/milind-soni/OpenMausBot) to 🌐 Web & Computer Use Agents
+- Added [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) to 🎨 Creative Agents
+- Added [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) to Emerging
+
+## 2026-12-08
+
+- Added [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk) to 🚀 Deployment
+- Added [Keenable MCP](https://github.com/keenableai/keenable-mcp) to Emerging
+- Added [LogBrew MCP](https://github.com/LogBrewCo/mcp) to Emerging
+
+## 2026-12-04
+
+- Added [HumanPen Skill](https://github.com/humanpen/humanpen-skill) to 🔬 Research Agents
+- Added [Proofline](https://github.com/Optitransfer/proofline) to Emerging
+- Added [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) to Emerging
+- Added [Off Grid AI browser extension](https://github.com/off-grid-ai/browser-extension) to Emerging
+- Added [YouTube Transcripts API](https://github.com/johnisanerd/Apify-Youtube-Transcripts-API) to Emerging
+- Added [Social Fetch](https://github.com/social-freak-ltd/socialfetch-mcp) to Emerging
+
+## 2026-12-02
+
+- Removed AutoNumerics from Emerging
+- Removed CAJAL from Emerging
+- Removed Hivemoot Colony from Emerging
+- Removed OIXA Protocol from Emerging
+- Removed OpenClaw Monitor from Emerging
+- Removed P2PCLAW
+- Removed Polaxis from Emerging
+- Removed Summoner from Emerging
+
+## 2026-12-01
+
+- Added [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) to 📊 Benchmarks
+- Added [TheoremOS](https://github.com/HuggingMath/theorem-os) to Emerging
+
+## 2026-11-26
+
+- Added [AlphaSift](https://github.com/ZhuLinsen/alphasift) to 🔬 Research Agents
+
+## 2026-11-25
+
+- Added [ANKITA](https://github.com/akyourowngames/A.N.K.I.T.A) to Emerging
+
+## 2026-11-24
+
+- Added [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) to 🌐 Web & Computer Use Agents
+
+## 2026-11-23
+
+- Added [YouTube MCP](https://github.com/tubeagentkit/youtube-mcp) to Emerging
+- Added [EvalShift](https://github.com/evalshift/evalshift-cli) to Emerging
+- Added [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) to Emerging
+- Added [Sillage](https://github.com/MarlBurroW/sillage) to Emerging
+
+## 2026-11-21
+
+- Added [Oh My Android](https://github.com/ateymoori/oh-my-android) to 🌐 Web & Computer Use Agents
+
+## 2026-11-20
+
+- Added [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot) to 📊 Benchmarks
+- Added [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) to 🔒 Security & Governance
+
+## 2026-11-19
+
+- Added [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) to Emerging
+
+## 2026-11-18
+
+- Added [Agent Substrate](https://github.com/agent-substrate/substrate) to 🚀 Deployment
+
+## 2026-11-17
+
+- Added [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) to 💻 Coding Agents
+
+## 2026-11-16
+
+- Added [Breatic](https://github.com/orime-org/breatic) to Emerging
+
+## 2026-11-12
+
+- Added [deja-vu](https://github.com/vshulcz/deja-vu) to 🧠 Memory
+
+## 2026-11-09
+
+- Added [Aident Loadout](https://github.com/Aident-AI/aident-skill) to Emerging
+- Added [Cloud Alter Ego](https://github.com/SebastiaanBoon/cloud-alter-ego) to Emerging
+
+## 2026-11-08
+
+- Added [BAXY](https://github.com/REDSOULTM/BAXY) to Emerging
+- Added [SUNGLASSES](https://github.com/sunglasses-dev/sunglasses) to Emerging
+
 ## 2026-11-04
 
 - Added [Codeman](https://github.com/Ark0N/Codeman) to 💻 Coding Agents
