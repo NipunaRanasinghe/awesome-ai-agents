@@ -2,6 +2,14 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-11
+
+- Added [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) to 🎨 Creative Agents
+- Added [Ailoy](https://github.com/brekkylab/ailoy) to 🌟 Core Frameworks
+- Added [ProPR](https://github.com/integry/propr) to 💻 Coding Agents
+- Added [FastTrade AI](https://github.com/kingabzpro/FastTrade-AI) to Emerging
+- Added [Cowork](https://github.com/slashman413/cowork) to Emerging
+
 ## 2026-12-10
 
 - Added [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) to Emerging
