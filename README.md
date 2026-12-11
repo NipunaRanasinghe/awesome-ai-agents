@@ -136,7 +136,7 @@ Agents designed for specific tasks or industries.
 | [Aster](https://github.com/Zfinix/aster)                              | ![](https://img.shields.io/github/stars/Zfinix/aster)                       | Open-source agent harness for software engineering work                          |
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own Git worktree  |
 | [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
-| [Cowork](https://github.com/slashman413/cowork)                       | ![](https://img.shields.io/github/stars/slashman413/cowork)                 | Self-hosted MCP task queue, scheduler, and multi-agent orchestrator              |
+| [Frink](https://github.com/benord-labs/frink)                         | ![](https://img.shields.io/github/stars/benord-labs/frink)                  | Desktop-first app for parallel agents and custom workflows                       |
 
 ### 🔬 Research Agents
 
@@ -154,11 +154,12 @@ Agents designed for specific tasks or industries.
 
 ### 🎨 Creative Agents
 
-| Name                                                           | Stars                                                                 | Description                                                                        |
-| -------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| [ShortGPT](https://github.com/RayVentura/ShortGPT)             | ![](https://img.shields.io/github/stars/RayVentura/ShortGPT)          | Short-form video generation agent                                                  |
-| [AI-town](https://github.com/a16z-infra/ai-town)               | ![](https://img.shields.io/github/stars/a16z-infra/ai-town)           | Virtual world simulation with AI agents                                            |
-| [NotFair](https://github.com/nowork-studio/notfair-plugin)     | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin) | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads management  |
+| Name                                                                      | Stars                                                                   | Description                                                                       |
+| ------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| [ShortGPT](https://github.com/RayVentura/ShortGPT)                        | ![](https://img.shields.io/github/stars/RayVentura/ShortGPT)            | Short-form video generation agent                                                 |
+| [AI-town](https://github.com/a16z-infra/ai-town)                          | ![](https://img.shields.io/github/stars/a16z-infra/ai-town)             | Virtual world simulation with AI agents                                           |
+| [NotFair](https://github.com/nowork-studio/notfair-plugin)                | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin)   | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads management |
+| [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) | ![](https://img.shields.io/github/stars/jangtrinh/design-os-3d-blender) | MCP server and agent skill for building parametric 3D parts in headless Blender   |
 
 ### 🌐 Web & Computer Use Agents
 
