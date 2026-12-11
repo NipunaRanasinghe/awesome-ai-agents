@@ -6,7 +6,7 @@
 
 # [![Awesome AI Agents](resources/images/image.jpg)](https://nipunaranasinghe.github.io/awesome-ai-agents/)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Lint](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/lint.yml?branch=main&label=lint)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/lint.yml) [![Links](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/links.yml?branch=main&label=links)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/links.yml) [![Last commit](https://img.shields.io/github/last-commit/NipunaRanasinghe/awesome-ai-agents?label=updated)](https://github.com/NipunaRanasinghe/awesome-ai-agents/commits/main) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Projects](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FNipunaRanasinghe%2Fawesome-ai-agents%2Fmain%2Fresources%2Fbadges%2Fprojects.json)](#contents) [![Contributors](https://img.shields.io/github/contributors/NipunaRanasinghe/awesome-ai-agents)](https://github.com/NipunaRanasinghe/awesome-ai-agents/pulls?q=is%3Apr+is%3Amerged) [![Lint](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/lint.yml?branch=main&label=lint)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/lint.yml) [![Links](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/links.yml?branch=main&label=links)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/links.yml) [![Last commit](https://img.shields.io/github/last-commit/NipunaRanasinghe/awesome-ai-agents?label=updated)](https://github.com/NipunaRanasinghe/awesome-ai-agents/commits/main) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 <!-- description -->
 
@@ -18,6 +18,18 @@ A curated list of frameworks, tools, and resources for building and deploying AI
   <a href="EMERGING.md"><b>🌱 Emerging</b></a> &nbsp;·&nbsp;
   <a href="CONTRIBUTING.md"><b>➕ Add your project</b></a>
 </p>
+
+</div>
+
+---
+
+<div align="center">
+
+A huge thank you to all our [amazing contributors](https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors)! Your contributions make this project better every day.
+
+<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors"><img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=20" alt="Contributors"></a>
+
+A special shoutout to all our [stargazers](https://github.com/NipunaRanasinghe/awesome-ai-agents/stargazers) for your support! **Star this repository** to stay updated and help grow the community of AI enthusiasts!
 
 </div>
 
@@ -367,16 +379,3 @@ Your contributions are welcome! Here's how to get started:
 - Submit a pull request with a clear description of your changes.
 
 For more details, see the [CONTRIBUTING.md](CONTRIBUTING.md) guide. Newer projects that don't yet meet the adoption bar can go in [EMERGING.md](EMERGING.md).
-
-<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=16" alt="Contributors">
-</a>
-
-## Footnotes
-
-A huge thank you to all our [amazing contributors](https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors)!
-
-Your contributions make this project better every day.
-
-⭐ A special shoutout to all our [stargazers](https://github.com/NipunaRanasinghe/awesome-ai-agents/stargazers) for your support!
-**Star this repository** to stay updated and help grow the community of AI enthusiasts!
