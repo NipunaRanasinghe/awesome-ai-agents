@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-11
 
 - Added [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) to 🎨 Creative Agents
+- Added [Ailoy](https://github.com/brekkylab/ailoy) to 🌟 Core Frameworks
 
 ## 2026-12-10
 
