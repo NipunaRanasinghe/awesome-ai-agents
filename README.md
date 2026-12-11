@@ -42,6 +42,7 @@ A special shoutout to all our [stargazers](https://github.com/NipunaRanasinghe/a
   - [💻 Coding Agents](#-coding-agents)
   - [🔬 Research Agents](#-research-agents)
   - [🎨 Creative Agents](#-creative-agents)
+  - [💼 Job & Career Agents](#-job--career-agents)
   - [🌐 Web & Computer Use Agents](#-web--computer-use-agents)
   - [🗣️ Programming Language Agents](#-programming-language-agents)
   - [🎙️ Voice Agents](#-voice-agents)
@@ -175,6 +176,14 @@ Agents designed for specific tasks or industries.
 | [NotFair](https://github.com/nowork-studio/notfair-plugin)                | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin)   | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads management |
 | [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) | ![](https://img.shields.io/github/stars/jangtrinh/design-os-3d-blender) | MCP server and agent skill for building parametric 3D parts in headless Blender   |
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills)  | ![](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills)  | Coding-agent skills and visual QA harness for Three.js and WebGL scenes           |
+
+### 💼 Job & Career Agents
+
+Agents specialized for job hunting, career planning and recruitment.
+
+| Name                                                         | Stars                                                            | Description                                                                                                |
+| ------------------------------------------------------------ | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| [OfferHuntCrew](https://github.com/C571467648/offerhuntcrew) | ![](https://img.shields.io/github/stars/C571467648/offerhuntcrew) | Open-source multi-agent AI team for job seekers — 5 AI roles (Architect / Career Coach / Job Scout / Interview Mentor / Resume Optimizer) covering job intelligence, application tracking, visual dashboards, todo management, interview prep and resume optimization |
 
 ### 🌐 Web & Computer Use Agents
 
