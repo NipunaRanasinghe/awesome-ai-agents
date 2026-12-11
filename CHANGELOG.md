@@ -8,6 +8,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Ailoy](https://github.com/brekkylab/ailoy) to 🌟 Core Frameworks
 - Added [ProPR](https://github.com/integry/propr) to 💻 Coding Agents
 - Added [FastTrade AI](https://github.com/kingabzpro/FastTrade-AI) to Emerging
+- Added [Cowork](https://github.com/slashman413/cowork) to Emerging
 
 ## 2026-12-10
 
