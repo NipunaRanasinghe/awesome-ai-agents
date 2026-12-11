@@ -10,6 +10,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [FastTrade AI](https://github.com/kingabzpro/FastTrade-AI) to Emerging
 - Added [Cowork](https://github.com/slashman413/cowork) to Emerging
 - Added [ValorBrain CLI](https://github.com/ValorBrain/valorbrain-cli) to Emerging
+- Added [Currency Agent](https://github.com/AllRates-Today/currency-agent) to Emerging
 
 ## 2026-12-10
 
