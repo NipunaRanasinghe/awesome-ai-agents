@@ -23,6 +23,18 @@ A curated list of frameworks, tools, and resources for building and deploying AI
 
 ---
 
+<div align="center">
+
+A huge thank you to all our [amazing contributors](https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors)! Your contributions make this project better every day.
+
+<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors"><img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=20" alt="Contributors"></a>
+
+A special shoutout to all our [stargazers](https://github.com/NipunaRanasinghe/awesome-ai-agents/stargazers) for your support! **Star this repository** to stay updated and help grow the community of AI enthusiasts!
+
+</div>
+
+---
+
 ## Contents
 
 - [🌟 Core Frameworks](#-core-frameworks)
@@ -367,16 +379,3 @@ Your contributions are welcome! Here's how to get started:
 - Submit a pull request with a clear description of your changes.
 
 For more details, see the [CONTRIBUTING.md](CONTRIBUTING.md) guide. Newer projects that don't yet meet the adoption bar can go in [EMERGING.md](EMERGING.md).
-
-<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=16" alt="Contributors">
-</a>
-
-## Footnotes
-
-A huge thank you to all our [amazing contributors](https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors)!
-
-Your contributions make this project better every day.
-
-⭐ A special shoutout to all our [stargazers](https://github.com/NipunaRanasinghe/awesome-ai-agents/stargazers) for your support!
-**Star this repository** to stay updated and help grow the community of AI enthusiasts!
