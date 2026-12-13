@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-13
 
 - Added [TulipFarm](https://github.com/TulipFarm/tulipfarm) to Emerging
+- Added [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) to Emerging
 
 ## 2026-12-11
 
