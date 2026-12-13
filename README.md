@@ -111,6 +111,7 @@ Frameworks for building and managing AI agents.
 | [LazyMind](https://github.com/LazyAGI/LazyMind)                            | ![](https://img.shields.io/github/stars/LazyAGI/LazyMind)                 | Self-hosted AI Skill Runtime with persisted workflow state and artifacts                                                                                                       |
 | [Swarms](https://github.com/kyegomez/swarms)                               | ![](https://img.shields.io/github/stars/kyegomez/swarms)                  | Multi-agent orchestration framework for building and running agent swarms                                                                                                      |
 | [Ailoy](https://github.com/brekkylab/ailoy)                                | ![](https://img.shields.io/github/stars/brekkylab/ailoy)                  | Open-source agent SDK that gives every agent its own Linux microVM sandbox, with Python, Node.js and Rust APIs                                                                 |
+| [kwant](https://github.com/alexsergivan/kwant)                             | ![](https://img.shields.io/github/stars/alexsergivan/kwant)               | Self-hosted team of AI bots in one Rust binary with SQLite: @mention handoffs, scheduled and webhook routines, approval before risky steps                                     |
 
 [agentlas-stars]: https://img.shields.io/github/stars/agentlas-ai/Agentlas-OS
 
