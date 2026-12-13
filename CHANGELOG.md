@@ -2,6 +2,49 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-13
+
+- Added [TulipFarm](https://github.com/TulipFarm/tulipfarm) to Emerging
+- Added [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) to Emerging
+- Added [kwant](https://github.com/alexsergivan/kwant) to 🌟 Core Frameworks
+
+## 2026-12-11
+
+- Added [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) to 🎨 Creative Agents
+- Added [Ailoy](https://github.com/brekkylab/ailoy) to 🌟 Core Frameworks
+- Added [ProPR](https://github.com/integry/propr) to 💻 Coding Agents
+- Added [FastTrade AI](https://github.com/kingabzpro/FastTrade-AI) to Emerging
+- Added [Cowork](https://github.com/slashman413/cowork) to Emerging
+- Added [ValorBrain CLI](https://github.com/ValorBrain/valorbrain-cli) to Emerging
+- Added [Currency Agent](https://github.com/AllRates-Today/currency-agent) to Emerging
+
+## 2026-12-10
+
+- Added [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) to Emerging
+- Added [Frink](https://github.com/benord-labs/frink) to 💻 Coding Agents
+- Added [swrm](https://github.com/surlymochan/swrm) to Emerging
+
+## 2026-12-09
+
+- Added [OpenMausBot](https://github.com/milind-soni/OpenMausBot) to 🌐 Web & Computer Use Agents
+- Added [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) to 🎨 Creative Agents
+- Added [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) to Emerging
+
+## 2026-12-08
+
+- Added [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk) to 🚀 Deployment
+- Added [Keenable MCP](https://github.com/keenableai/keenable-mcp) to Emerging
+- Added [LogBrew MCP](https://github.com/LogBrewCo/mcp) to Emerging
+
+## 2026-12-04
+
+- Added [HumanPen Skill](https://github.com/humanpen/humanpen-skill) to 🔬 Research Agents
+- Added [Proofline](https://github.com/Optitransfer/proofline) to Emerging
+- Added [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) to Emerging
+- Added [Off Grid AI browser extension](https://github.com/off-grid-ai/browser-extension) to Emerging
+- Added [YouTube Transcripts API](https://github.com/johnisanerd/Apify-Youtube-Transcripts-API) to Emerging
+- Added [Social Fetch](https://github.com/social-freak-ltd/socialfetch-mcp) to Emerging
+
 ## 2026-12-02
 
 - Removed AutoNumerics from Emerging
