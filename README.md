@@ -318,19 +318,20 @@ Key research papers, benchmarks, and surveys on AI agents.
 
 ### 📄 Papers
 
-| Title                                                                   | Link                                      | Description                                                                                                     |
-| ----------------------------------------------------------------------- | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| The Rise of LLM-Based Agents                                            | [arXiv](https://arxiv.org/abs/2309.07864) | Comprehensive survey on LLM-based agents                                                                        |
-| Tool Learning with Foundation Models                                    | [arXiv](https://arxiv.org/abs/2304.08354) | Tool usage in AI agents                                                                                         |
-| Multi-Agent Collaboration                                               | [arXiv](https://arxiv.org/abs/2308.08262) | Collaboration in multi-agent systems                                                                            |
-| Large Language Model based Multi-Agents                                 | [arXiv](https://arxiv.org/abs/2312.01845) | Survey of progress and challenges                                                                               |
-| Agentic AI Systems                                                      | [arXiv](https://arxiv.org/abs/2401.08231) | Components and applications of agentic AI                                                                       |
-| A Survey on LLM-based Autonomous Agents                                 | [arXiv](https://arxiv.org/abs/2308.11432) | Focus on autonomous LLM agents                                                                                  |
-| OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents | [arXiv](https://arxiv.org/abs/2504.16918) | Four-agent pipeline with bandit scheduling turns optimization problems into solver code                         |
-| Training Agents to Evolve with Their Harness (HAT)                      | [arXiv](https://arxiv.org/abs/2608.15763) | Harness-aware training for a live-commerce agent, with evaluation on changing skills, tools, prompts, and hooks |
-| The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses   | [SSRN](https://ssrn.com/abstract=7186738) | Control strategies, agentic RL, termination and recovery, skills, and harnesses around the agent loop           |
-| AgonAlpha: Autonomous Alpha Discovery                                   | [arXiv](https://arxiv.org/abs/2608.11250) | Alpha-mining agents with an adversarial reviewer that re-runs and can veto results                              |
-| AutoSR: Automatic Symbolic Regression by Searching Research States      | [arXiv](https://arxiv.org/abs/2608.16876) | Proposer and reviewer agents that search research states for symbolic regression                                |
+| Title                                                                   | Link                                                | Description                                                                                                     |
+| ----------------------------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| The Rise of LLM-Based Agents                                            | [arXiv](https://arxiv.org/abs/2309.07864)           | Comprehensive survey on LLM-based agents                                                                        |
+| Tool Learning with Foundation Models                                    | [arXiv](https://arxiv.org/abs/2304.08354)           | Tool usage in AI agents                                                                                         |
+| Multi-Agent Collaboration                                               | [arXiv](https://arxiv.org/abs/2308.08262)           | Collaboration in multi-agent systems                                                                            |
+| Large Language Model based Multi-Agents                                 | [arXiv](https://arxiv.org/abs/2312.01845)           | Survey of progress and challenges                                                                               |
+| Agentic AI Systems                                                      | [arXiv](https://arxiv.org/abs/2401.08231)           | Components and applications of agentic AI                                                                       |
+| A Survey on LLM-based Autonomous Agents                                 | [arXiv](https://arxiv.org/abs/2308.11432)           | Focus on autonomous LLM agents                                                                                  |
+| OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents | [arXiv](https://arxiv.org/abs/2504.16918)           | Four-agent pipeline with bandit scheduling turns optimization problems into solver code                         |
+| Training Agents to Evolve with Their Harness (HAT)                      | [arXiv](https://arxiv.org/abs/2608.15763)           | Harness-aware training for a live-commerce agent, with evaluation on changing skills, tools, prompts, and hooks |
+| The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses   | [SSRN](https://ssrn.com/abstract=7186738)           | Control strategies, agentic RL, termination and recovery, skills, and harnesses around the agent loop           |
+| AgonAlpha: Autonomous Alpha Discovery                                   | [arXiv](https://arxiv.org/abs/2608.11250)           | Alpha-mining agents with an adversarial reviewer that re-runs and can veto results                              |
+| AutoSR: Automatic Symbolic Regression by Searching Research States      | [arXiv](https://arxiv.org/abs/2608.16876)           | Proposer and reviewer agents that search research states for symbolic regression                                |
+| What's Missing in Autonomous Research? A Systematization                | [DOI](https://doi.org/10.21203/rs.3.rs-10060294/v1) | Survey of 56 autonomous research systems on seven axes; only 4 gate paper-level claims before release           |
 
 ### 📊 Benchmarks
 
