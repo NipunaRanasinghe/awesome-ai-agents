@@ -6,23 +6,30 @@
 
 # [![Awesome AI Agents](resources/images/image.jpg)](https://nipunaranasinghe.github.io/awesome-ai-agents/)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Projects](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FNipunaRanasinghe%2Fawesome-ai-agents%2Fmain%2Fresources%2Fbadges%2Fprojects.json)](#contents) [![Contributors](https://img.shields.io/github/contributors/NipunaRanasinghe/awesome-ai-agents)](https://github.com/NipunaRanasinghe/awesome-ai-agents/pulls?q=is%3Apr+is%3Amerged) [![Lint](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/lint.yml?branch=main&label=lint)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/lint.yml) [![Links](https://img.shields.io/github/actions/workflow/status/NipunaRanasinghe/awesome-ai-agents/links.yml?branch=main&label=links)](https://github.com/NipunaRanasinghe/awesome-ai-agents/actions/workflows/links.yml) [![Last commit](https://img.shields.io/github/last-commit/NipunaRanasinghe/awesome-ai-agents?label=updated)](https://github.com/NipunaRanasinghe/awesome-ai-agents/commits/main) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 <!-- description -->
 
-_Autonomous software systems that use AI models to plan and take actions._
+A curated list of frameworks, tools, and resources for building and deploying AI agents.
 
 <p>
-  <a href="https://nipunaranasinghe.github.io/awesome-ai-agents/"><img src="https://img.shields.io/badge/Browse_the_list_as_a_website-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" height="40" alt="Browse the list as a website"></a>&nbsp;&nbsp;<a href="CHANGELOG.md"><img src="https://img.shields.io/badge/What%27s_new-Changelog-0a7bbc?style=for-the-badge&logo=keepachangelog&logoColor=white" height="40" alt="What's new — Changelog"></a>
+  <a href="https://nipunaranasinghe.github.io/awesome-ai-agents/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md"><b>📜 What's new</b></a> &nbsp;·&nbsp;
+  <a href="EMERGING.md"><b>🌱 Emerging</b></a> &nbsp;·&nbsp;
+  <a href="CONTRIBUTING.md"><b>➕ Add your project</b></a>
 </p>
 
-<!-- contributors -->
+</div>
 
-<a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Built_by_the_community-Add_your_project-8250df?style=for-the-badge&logo=github&logoColor=white" height="40" alt="Built by the community — Add your project"></a>
+---
 
-<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=16" alt="Contributors">
-</a>
+<div align="center">
+
+A huge thank you to all our [amazing contributors](https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors)! Your contributions make this project better every day.
+
+<a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors"><img src="https://contrib.rocks/image?repo=NipunaRanasinghe/awesome-ai-agents&columns=20" alt="Contributors"></a>
+
+A special shoutout to all our [stargazers](https://github.com/NipunaRanasinghe/awesome-ai-agents/stargazers) for your support! **Star this repository** to stay updated and help grow the community of AI enthusiasts!
 
 </div>
 
@@ -103,6 +110,7 @@ Frameworks for building and managing AI agents.
 | [Markus](https://github.com/markus-global/markus)                          | ![](https://img.shields.io/github/stars/markus-global/markus)             | Platform for building and running teams of AI agents with roles, task delegation, and persistent memory                                                                        |
 | [LazyMind](https://github.com/LazyAGI/LazyMind)                            | ![](https://img.shields.io/github/stars/LazyAGI/LazyMind)                 | Self-hosted AI Skill Runtime with persisted workflow state and artifacts                                                                                                       |
 | [Swarms](https://github.com/kyegomez/swarms)                               | ![](https://img.shields.io/github/stars/kyegomez/swarms)                  | Multi-agent orchestration framework for building and running agent swarms                                                                                                      |
+| [Ailoy](https://github.com/brekkylab/ailoy)                                | ![](https://img.shields.io/github/stars/brekkylab/ailoy)                  | Open-source agent SDK that gives every agent its own Linux microVM sandbox, with Python, Node.js and Rust APIs                                                                 |
 
 [agentlas-stars]: https://img.shields.io/github/stars/agentlas-ai/Agentlas-OS
 
@@ -117,6 +125,7 @@ Agents designed for specific tasks or industries.
 | Name                                                                  | Stars                                                                       | Description                                                                      |
 | --------------------------------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | [SWE-agent](https://github.com/SWE-agent/SWE-agent)                   | ![](https://img.shields.io/github/stars/SWE-agent/SWE-agent)                | AI agent for software engineering tasks                                          |
+| [ProPR](https://github.com/integry/propr)                             | ![](https://img.shields.io/github/stars/integry/propr)                      | Turns labeled GitHub issues into PRs using coding agents in parallel containers  |
 | [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot)                | ![](https://img.shields.io/github/stars/Pythagora-io/gpt-pilot)             | Assists in writing and debugging code                                            |
 | [OpenHands](https://github.com/OpenHands/OpenHands)                   | ![](https://img.shields.io/github/stars/OpenHands/OpenHands)                | Open-source AI software development agents (formerly OpenDevin)                  |
 | [Devika](https://github.com/stitionai/devika)                         | ![](https://img.shields.io/github/stars/stitionai/devika)                   | Agentic AI Software Engineer that writes code from natural instructions          |
@@ -141,6 +150,7 @@ Agents designed for specific tasks or industries.
 | [Aster](https://github.com/Zfinix/aster)                              | ![](https://img.shields.io/github/stars/Zfinix/aster)                       | Open-source agent harness for software engineering work                          |
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own Git worktree  |
 | [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
+| [Frink](https://github.com/benord-labs/frink)                         | ![](https://img.shields.io/github/stars/benord-labs/frink)                  | Desktop-first app for parallel agents and custom workflows                       |
 
 ### 🔬 Research Agents
 
@@ -158,11 +168,13 @@ Agents designed for specific tasks or industries.
 
 ### 🎨 Creative Agents
 
-| Name                                                           | Stars                                                                 | Description                                                                        |
-| -------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| [ShortGPT](https://github.com/RayVentura/ShortGPT)             | ![](https://img.shields.io/github/stars/RayVentura/ShortGPT)          | Short-form video generation agent                                                  |
-| [AI-town](https://github.com/a16z-infra/ai-town)               | ![](https://img.shields.io/github/stars/a16z-infra/ai-town)           | Virtual world simulation with AI agents                                            |
-| [NotFair](https://github.com/nowork-studio/notfair-plugin)     | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin) | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads management  |
+| Name                                                                      | Stars                                                                   | Description                                                                       |
+| ------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| [ShortGPT](https://github.com/RayVentura/ShortGPT)                        | ![](https://img.shields.io/github/stars/RayVentura/ShortGPT)            | Short-form video generation agent                                                 |
+| [AI-town](https://github.com/a16z-infra/ai-town)                          | ![](https://img.shields.io/github/stars/a16z-infra/ai-town)             | Virtual world simulation with AI agents                                           |
+| [NotFair](https://github.com/nowork-studio/notfair-plugin)                | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin)   | Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads management |
+| [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) | ![](https://img.shields.io/github/stars/jangtrinh/design-os-3d-blender) | MCP server and agent skill for building parametric 3D parts in headless Blender   |
+| [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills)  | ![](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills)  | Coding-agent skills and visual QA harness for Three.js and WebGL scenes           |
 
 ### 🌐 Web & Computer Use Agents
 
@@ -306,19 +318,20 @@ Key research papers, benchmarks, and surveys on AI agents.
 
 ### 📄 Papers
 
-| Title                                                                   | Link                                      | Description                                                                                                     |
-| ----------------------------------------------------------------------- | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| The Rise of LLM-Based Agents                                            | [arXiv](https://arxiv.org/abs/2309.07864) | Comprehensive survey on LLM-based agents                                                                        |
-| Tool Learning with Foundation Models                                    | [arXiv](https://arxiv.org/abs/2304.08354) | Tool usage in AI agents                                                                                         |
-| Multi-Agent Collaboration                                               | [arXiv](https://arxiv.org/abs/2308.08262) | Collaboration in multi-agent systems                                                                            |
-| Large Language Model based Multi-Agents                                 | [arXiv](https://arxiv.org/abs/2312.01845) | Survey of progress and challenges                                                                               |
-| Agentic AI Systems                                                      | [arXiv](https://arxiv.org/abs/2401.08231) | Components and applications of agentic AI                                                                       |
-| A Survey on LLM-based Autonomous Agents                                 | [arXiv](https://arxiv.org/abs/2308.11432) | Focus on autonomous LLM agents                                                                                  |
-| OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents | [arXiv](https://arxiv.org/abs/2504.16918) | Four-agent pipeline with bandit scheduling turns optimization problems into solver code                         |
-| Training Agents to Evolve with Their Harness (HAT)                      | [arXiv](https://arxiv.org/abs/2608.15763) | Harness-aware training for a live-commerce agent, with evaluation on changing skills, tools, prompts, and hooks |
-| The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses   | [SSRN](https://ssrn.com/abstract=7186738) | Control strategies, agentic RL, termination and recovery, skills, and harnesses around the agent loop           |
-| AgonAlpha: Autonomous Alpha Discovery                                   | [arXiv](https://arxiv.org/abs/2608.11250) | Alpha-mining agents with an adversarial reviewer that re-runs and can veto results                              |
-| AutoSR: Automatic Symbolic Regression by Searching Research States      | [arXiv](https://arxiv.org/abs/2608.16876) | Proposer and reviewer agents that search research states for symbolic regression                                |
+| Title                                                                   | Link                                                | Description                                                                                                     |
+| ----------------------------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| The Rise of LLM-Based Agents                                            | [arXiv](https://arxiv.org/abs/2309.07864)           | Comprehensive survey on LLM-based agents                                                                        |
+| Tool Learning with Foundation Models                                    | [arXiv](https://arxiv.org/abs/2304.08354)           | Tool usage in AI agents                                                                                         |
+| Multi-Agent Collaboration                                               | [arXiv](https://arxiv.org/abs/2308.08262)           | Collaboration in multi-agent systems                                                                            |
+| Large Language Model based Multi-Agents                                 | [arXiv](https://arxiv.org/abs/2312.01845)           | Survey of progress and challenges                                                                               |
+| Agentic AI Systems                                                      | [arXiv](https://arxiv.org/abs/2401.08231)           | Components and applications of agentic AI                                                                       |
+| A Survey on LLM-based Autonomous Agents                                 | [arXiv](https://arxiv.org/abs/2308.11432)           | Focus on autonomous LLM agents                                                                                  |
+| OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents | [arXiv](https://arxiv.org/abs/2504.16918)           | Four-agent pipeline with bandit scheduling turns optimization problems into solver code                         |
+| Training Agents to Evolve with Their Harness (HAT)                      | [arXiv](https://arxiv.org/abs/2608.15763)           | Harness-aware training for a live-commerce agent, with evaluation on changing skills, tools, prompts, and hooks |
+| The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses   | [SSRN](https://ssrn.com/abstract=7186738)           | Control strategies, agentic RL, termination and recovery, skills, and harnesses around the agent loop           |
+| AgonAlpha: Autonomous Alpha Discovery                                   | [arXiv](https://arxiv.org/abs/2608.11250)           | Alpha-mining agents with an adversarial reviewer that re-runs and can veto results                              |
+| AutoSR: Automatic Symbolic Regression by Searching Research States      | [arXiv](https://arxiv.org/abs/2608.16876)           | Proposer and reviewer agents that search research states for symbolic regression                                |
+| What's Missing in Autonomous Research? A Systematization                | [DOI](https://doi.org/10.21203/rs.3.rs-10060294/v1) | Survey of 56 autonomous research systems on seven axes; only 4 gate paper-level claims before release           |
 
 ### 📊 Benchmarks
 
@@ -367,12 +380,3 @@ Your contributions are welcome! Here's how to get started:
 - Submit a pull request with a clear description of your changes.
 
 For more details, see the [CONTRIBUTING.md](CONTRIBUTING.md) guide. Newer projects that don't yet meet the adoption bar can go in [EMERGING.md](EMERGING.md).
-
-## Footnotes
-
-A huge thank you to all our [amazing contributors](https://github.com/NipunaRanasinghe/awesome-ai-agents/graphs/contributors)!
-
-Your contributions make this project better every day.
-
-⭐ A special shoutout to all our [stargazers](https://github.com/NipunaRanasinghe/awesome-ai-agents/stargazers) for your support!
-**Star this repository** to stay updated and help grow the community of AI enthusiasts!
