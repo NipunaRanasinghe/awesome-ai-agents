@@ -6,6 +6,7 @@ Entries added to or removed from the list, generated automatically from README a
 
 - Added [TulipFarm](https://github.com/TulipFarm/tulipfarm) to Emerging
 - Added [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) to Emerging
+- Added [kwant](https://github.com/alexsergivan/kwant) to 🌟 Core Frameworks
 
 ## 2026-12-11
 
