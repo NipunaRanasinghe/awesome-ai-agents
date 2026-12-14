@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-14
 
 - Added [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) to Emerging
+- Added [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) to 🎨 Creative Agents
 
 ## 2026-12-13
 
