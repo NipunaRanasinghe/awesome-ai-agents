@@ -8,6 +8,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) to 🎨 Creative Agents
 - Added [next-vibe](https://github.com/techfreaque/next-vibe) to Emerging
 - Added [Club Botguin](https://github.com/clubbotguin/clubbotguin) to Emerging
+- Added [agentest](https://github.com/srpadmanabhuni/agentest) to 📊 Evaluation
 
 ## 2026-12-13
 
