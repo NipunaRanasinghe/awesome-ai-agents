@@ -7,6 +7,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) to Emerging
 - Added [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) to 🎨 Creative Agents
 - Added [next-vibe](https://github.com/techfreaque/next-vibe) to Emerging
+- Added [Club Botguin](https://github.com/clubbotguin/clubbotguin) to Emerging
 
 ## 2026-12-13
 
