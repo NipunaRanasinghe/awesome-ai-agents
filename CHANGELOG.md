@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-14
+
+- Added [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) to Emerging
+
 ## 2026-12-13
 
 - Added [TulipFarm](https://github.com/TulipFarm/tulipfarm) to Emerging
