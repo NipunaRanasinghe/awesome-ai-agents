@@ -6,6 +6,7 @@ Entries added to or removed from the list, generated automatically from README a
 
 - Added [agentgateway](https://github.com/agentgateway/agentgateway) to 🚀 Deployment
 - Added [AGENTS.md](https://github.com/agentsmd/agents.md) to 🔌 Protocols
+- Added [QuantDinger](https://github.com/OpenByteInc/QuantDinger) to 🔬 Research Agents
 
 ## 2026-12-14
 
