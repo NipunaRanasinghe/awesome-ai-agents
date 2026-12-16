@@ -274,6 +274,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Noveum Trace](https://github.com/Noveum/noveum-trace)           | ![](https://img.shields.io/github/stars/Noveum/noveum-trace)          | Python SDK for tracing LLM calls and agent workflows in the hosted Noveum platform                    |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)    | ![](https://img.shields.io/github/stars/Continuum-AI-Corp/OrcaReplay) | Records a coding-agent run below the harness and replays it offline byte-for-byte                     |
 | [Bifrost](https://github.com/maximhq/bifrost)                    | ![](https://img.shields.io/github/stars/maximhq/bifrost)              | OpenAI-compatible LLM gateway with multi-provider routing, failover, and tracing                      |
+| [traceroot](https://github.com/traceroot-ai/traceroot)           | ![](https://img.shields.io/github/stars/traceroot-ai/traceroot)       | Open-source platform for tracing agents and flagging failing production runs with LLM-judge detectors |
 
 ### 🚀 Deployment
 
