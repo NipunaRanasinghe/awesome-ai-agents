@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-16
+
+- Added [traceroot](https://github.com/traceroot-ai/traceroot) to 📈 Observability
+
 ## 2026-12-15
 
 - Added [agentgateway](https://github.com/agentgateway/agentgateway) to 🚀 Deployment
