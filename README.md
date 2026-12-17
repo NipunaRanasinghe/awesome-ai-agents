@@ -248,6 +248,7 @@ Tools and systems for managing AI agents.
 | [Busabase](https://github.com/busabase/busabase)                       | ![](https://img.shields.io/github/stars/busabase/busabase)               | Open-source agent workspace with auditable, permission-aware ChangeRequests             |
 | [SuperLocalMemory](https://github.com/qualixar/superlocalmemory)       | ![](https://img.shields.io/github/stars/qualixar/superlocalmemory)       | Local-first governed memory shared across Claude Code, Codex, Cursor and any MCP client |
 | [deja-vu](https://github.com/vshulcz/deja-vu)                          | ![](https://img.shields.io/github/stars/vshulcz/deja-vu)                 | Local cross-session memory, search, file recovery, and MCP server for 43 coding agents  |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom)                  | ![](https://img.shields.io/github/stars/ClickHouse/loom)                 | Self-hosted MCP memory for coding agents that flags lessons when linked code changes    |
 
 ### 📊 Evaluation
 
