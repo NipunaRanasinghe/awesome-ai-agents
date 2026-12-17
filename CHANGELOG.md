@@ -8,6 +8,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Updated [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) link (repo moved)
 - Added [AgentBox](https://github.com/madarco/agentbox) to 💻 Coding Agents
 - Added [AION](https://github.com/ztxtech/aion) to Emerging
+- Added [Magic Hour Skills](https://github.com/magichourhq/skills) to Emerging
 
 ## 2026-12-16
 
