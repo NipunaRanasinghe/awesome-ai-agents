@@ -178,7 +178,6 @@ Agents designed for specific tasks or industries.
 | [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)                               | ![](https://img.shields.io/github/stars/jangtrinh/design-os-3d-blender)                     | MCP server and agent skill for building parametric 3D parts in headless Blender       |
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills)                                | ![](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills)                      | Coding-agent skills and visual QA harness for Three.js and WebGL scenes               |
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for technical SEO audits, structured data and AI-search visibility |
-| [Magic Hour Skills](https://github.com/magichourhq/skills) | ![](https://img.shields.io/github/stars/magichourhq/skills) | Official agent skills for AI image, video, and audio workflows via Magic Hour MCP server or API |
 
 ### 🌐 Web & Computer Use Agents
 
