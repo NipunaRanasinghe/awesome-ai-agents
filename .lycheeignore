@@ -1,0 +1,5 @@
+# Hidden from logged-out visitors
+^https://github\.com/NipunaRanasinghe/awesome-ai-agents/stargazers$
+# Block automated requests
+^https://ssrn\.com/
+^https://www\.deeplearning\.ai/the-batch/
