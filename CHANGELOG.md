@@ -7,6 +7,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Updated [Cloud Alter Ego](https://github.com/SebastiaanBoon/alter-ego) link (repo moved)
 - Updated [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) link (repo moved)
 - Added [AgentBox](https://github.com/madarco/agentbox) to 💻 Coding Agents
+- Added [AION](https://github.com/ztxtech/aion) to Emerging
 
 ## 2026-12-16
 
