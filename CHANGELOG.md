@@ -2,6 +2,11 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-17
+
+- Updated [Cloud Alter Ego](https://github.com/SebastiaanBoon/alter-ego) link (repo moved)
+- Updated [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) link (repo moved)
+
 ## 2026-12-16
 
 - Added [traceroot](https://github.com/traceroot-ai/traceroot) to 📈 Observability
