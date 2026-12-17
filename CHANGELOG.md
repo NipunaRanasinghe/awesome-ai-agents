@@ -9,6 +9,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [AgentBox](https://github.com/madarco/agentbox) to 💻 Coding Agents
 - Added [AION](https://github.com/ztxtech/aion) to Emerging
 - Added [Magic Hour Skills](https://github.com/magichourhq/skills) to Emerging
+- Added [ClickHouse Loom](https://github.com/ClickHouse/loom) to 🧠 Memory
 
 ## 2026-12-16
 
