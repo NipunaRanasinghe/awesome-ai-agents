@@ -153,6 +153,7 @@ Agents designed for specific tasks or industries.
 | [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
 | [Frink](https://github.com/benord-labs/frink)                         | ![](https://img.shields.io/github/stars/benord-labs/frink)                  | Desktop-first app for parallel agents and custom workflows                       |
 | [AgentBox](https://github.com/madarco/agentbox)                       | ![](https://img.shields.io/github/stars/madarco/agentbox)                   | Runs coding agents in parallel in isolated containers or VMs, local or cloud     |
+| [A7s Builder](https://github.com/A7s-AI/a7s-builder)                  | ![](https://img.shields.io/github/stars/A7s-AI/a7s-builder)                 | Full-stack AI product builder for coding agents on Cloudflare (Workers, D1, R2)  |
 
 ### 🔬 Research Agents
 
