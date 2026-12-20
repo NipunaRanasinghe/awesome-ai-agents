@@ -306,6 +306,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [AffixIO](https://github.com/AffixIO/SDK)                                         | ![](https://img.shields.io/github/stars/AffixIO/SDK)                        | Policy gate for agent tool calls with signed allow or deny decisions, verified offline     |
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                 | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                  | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)              | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)        | Local payment runtime for agents with owner-set spending limits and per-command approval   |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | ![](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer) | Offline scanner for agent and MCP code - missing timeouts, untyped tool params, over-broad tool grants - that applies the fixes |
 
 ### 🔌 Protocols
 
