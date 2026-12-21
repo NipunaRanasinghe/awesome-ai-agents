@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-21
+
+- Added [A7s Builder](https://github.com/A7s-AI/a7s-builder) to 💻 Coding Agents
+
 ## 2026-12-18
 
 - Added [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) to Emerging
