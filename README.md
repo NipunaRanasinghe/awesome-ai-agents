@@ -152,6 +152,8 @@ Agents designed for specific tasks or industries.
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | ![](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator) | Desktop app running 35+ coding agents in parallel, each in its own Git worktree  |
 | [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
 | [Frink](https://github.com/benord-labs/frink)                         | ![](https://img.shields.io/github/stars/benord-labs/frink)                  | Desktop-first app for parallel agents and custom workflows                       |
+| [AgentBox](https://github.com/madarco/agentbox)                       | ![](https://img.shields.io/github/stars/madarco/agentbox)                   | Runs coding agents in parallel in isolated containers or VMs, local or cloud     |
+| [A7s Builder](https://github.com/A7s-AI/a7s-builder)                  | ![](https://img.shields.io/github/stars/A7s-AI/a7s-builder)                 | Full-stack AI product builder for coding agents on Cloudflare (Workers, D1, R2)  |
 
 ### 🔬 Research Agents
 
@@ -164,6 +166,7 @@ Agents designed for specific tasks or industries.
 | [Agon](https://github.com/AutoResearch-Factory/Agon)            | ![](https://img.shields.io/github/stars/AutoResearch-Factory/Agon)  | Prompt Economy orchestrator: reusable scientist/coder/auditor loops instead of per-task prompts, 18 roles, 10+ disciplines |
 | [Caesar](https://github.com/jasonzliang/caesar-agent)           | ![](https://img.shields.io/github/stars/jasonzliang/caesar-agent)   | Builds a knowledge graph while exploring the web, then refines drafts via adversarial synthesis                            |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift)             | ![](https://img.shields.io/github/stars/ZhuLinsen/alphasift)        | Multi-market equity research agent with deterministic red-flag cap, walk-forward validation, and 14-tool STDIO MCP         |
+| [QuantDinger](https://github.com/OpenByteInc/QuantDinger)       | ![](https://img.shields.io/github/stars/OpenByteInc/QuantDinger)    | Self-hosted financial research platform for agents to study market factors and test Python strategies against a baseline   |
 
 | [HumanPen Skill](https://github.com/humanpen/humanpen-skill)             | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)             | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service                                                                |
 
@@ -177,6 +180,7 @@ Agents designed for specific tasks or industries.
 | [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)                               | ![](https://img.shields.io/github/stars/jangtrinh/design-os-3d-blender)                     | MCP server and agent skill for building parametric 3D parts in headless Blender       |
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills)                                | ![](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills)                      | Coding-agent skills and visual QA harness for Three.js and WebGL scenes               |
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for technical SEO audits, structured data and AI-search visibility |
+| [motion-skills](https://github.com/iart-ai/motion-skills)                                               | ![](https://img.shields.io/github/stars/iart-ai/motion-skills)                              | Agent skills for making motion graphics, animation and video with coding agents       |
 
 ### 🌐 Web & Computer Use Agents
 
@@ -246,6 +250,8 @@ Tools and systems for managing AI agents.
 | [Busabase](https://github.com/busabase/busabase)                       | ![](https://img.shields.io/github/stars/busabase/busabase)               | Open-source agent workspace with auditable, permission-aware ChangeRequests             |
 | [SuperLocalMemory](https://github.com/qualixar/superlocalmemory)       | ![](https://img.shields.io/github/stars/qualixar/superlocalmemory)       | Local-first governed memory shared across Claude Code, Codex, Cursor and any MCP client |
 | [deja-vu](https://github.com/vshulcz/deja-vu)                          | ![](https://img.shields.io/github/stars/vshulcz/deja-vu)                 | Local cross-session memory, search, file recovery, and MCP server for 43 coding agents  |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom)                  | ![](https://img.shields.io/github/stars/ClickHouse/loom)                 | Self-hosted MCP memory for coding agents that flags lessons when linked code changes    |
+| [Lobu](https://github.com/lobu-ai/lobu)                                | ![](https://img.shields.io/github/stars/lobu-ai/lobu)                    | Context layer and ontology so agents share the same company entities and metrics        |
 
 ### 📊 Evaluation
 
@@ -257,6 +263,7 @@ Tools and systems for managing AI agents.
 | [ax](https://github.com/Necmttn/ax)                             | ![](https://img.shields.io/github/stars/Necmttn/ax)               | Local-first evidence graph for coding-agent sessions, tool calls, skills, and cost    |
 | [Agent Evaluation](https://github.com/awslabs/agent-evaluation) | ![](https://img.shields.io/github/stars/awslabs/agent-evaluation) | Benchmarking agent capabilities                                                       |
 | [Simple Evals](https://github.com/openai/simple-evals)          | ![](https://img.shields.io/github/stars/openai/simple-evals)      | OpenAI's lightweight LLM evaluation library                                           |
+| [agentest](https://github.com/srpadmanabhuni/agentest)          | ![](https://img.shields.io/github/stars/srpadmanabhuni/agentest)  | Offline pytest checks of agent traces for false success claims and unauthorized tools |
 
 ### 📈 Observability
 
@@ -272,6 +279,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Noveum Trace](https://github.com/Noveum/noveum-trace)           | ![](https://img.shields.io/github/stars/Noveum/noveum-trace)          | Python SDK for tracing LLM calls and agent workflows in the hosted Noveum platform                    |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)    | ![](https://img.shields.io/github/stars/Continuum-AI-Corp/OrcaReplay) | Records a coding-agent run below the harness and replays it offline byte-for-byte                     |
 | [Bifrost](https://github.com/maximhq/bifrost)                    | ![](https://img.shields.io/github/stars/maximhq/bifrost)              | OpenAI-compatible LLM gateway with multi-provider routing, failover, and tracing                      |
+| [traceroot](https://github.com/traceroot-ai/traceroot)           | ![](https://img.shields.io/github/stars/traceroot-ai/traceroot)       | Open-source platform for tracing agents and flagging failing production runs with LLM-judge detectors |
 
 ### 🚀 Deployment
 
@@ -283,23 +291,25 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Warren](https://github.com/jayminwest/warren)                  | ![](https://img.shields.io/github/stars/jayminwest/warren)         | Runs coding agents with isolation, lifecycle management, spend limits, recovery, and Git delivery |
 | [Agent Substrate](https://github.com/agent-substrate/substrate) | ![](https://img.shields.io/github/stars/agent-substrate/substrate) | Kubernetes runtime that runs agents in gVisor or microVM sandboxes and suspends idle ones         |
 | [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk)       | ![](https://img.shields.io/github/stars/buddy/sandbox-sdk)         | TypeScript SDK that creates isolated Ubuntu sandboxes in the Buddy.Works cloud and runs commands  |
+| [agentgateway](https://github.com/agentgateway/agentgateway)    | ![](https://img.shields.io/github/stars/agentgateway/agentgateway) | Proxy for routing, securing and observing agent traffic over MCP and A2A                          |
 
 ### 🔒 Security & Governance
 
-| Name                                                                              | Stars                                                                       | Description                                                                                |
-| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) | ![](https://img.shields.io/github/stars/microsoft/agent-governance-toolkit) | Policy enforcement, zero-trust identity, and execution sandboxing for autonomous AI agents |
-| [Garak](https://github.com/NVIDIA/garak)                                          | ![](https://img.shields.io/github/stars/NVIDIA/garak)                       | LLM vulnerability scanner - probes for prompt injection, data leakage, and hallucination   |
-| [Presidio](https://github.com/data-privacy-stack/presidio)                        | ![](https://img.shields.io/github/stars/data-privacy-stack/presidio)        | PII detection, redaction, and anonymization across text, images, and structured data       |
-| [Guardrails AI](https://github.com/guardrails-ai/guardrails)                      | ![](https://img.shields.io/github/stars/guardrails-ai/guardrails)           | Output validation and guardrails for LLM responses                                         |
-| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)                      | ![](https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails)             | Programmable guardrails for LLM-based conversational systems                               |
-| [sofagent](https://github.com/KongFangXun/sofagent)                               | ![](https://img.shields.io/github/stars/KongFangXun/sofagent)               | Commit-time audit harness for coding agents - git-diff rules, HMAC audit trail, rollback   |
-| [hermes-jailbench](https://github.com/hermes-labs-ai/hermes-jailbench)            | ![](https://img.shields.io/github/stars/hermes-labs-ai/hermes-jailbench)    | Deterministic jailbreak regression benchmark for known-pattern attacks                     |
-| [LintLang](https://github.com/hermes-labs-ai/lintlang)                            | ![](https://img.shields.io/github/stars/hermes-labs-ai/lintlang)            | Zero-LLM static analysis for agent configs, tool descriptions, and prompts                 |
-| [Little Canary](https://github.com/hermes-labs-ai/little-canary)                  | ![](https://img.shields.io/github/stars/hermes-labs-ai/little-canary)       | Sacrificial-canary prompt-injection preflight (block / flag / pass)                        |
-| [AffixIO](https://github.com/AffixIO/SDK)                                         | ![](https://img.shields.io/github/stars/AffixIO/SDK)                        | Policy gate for agent tool calls with signed allow or deny decisions, verified offline     |
-| [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                 | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                  | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
-| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)              | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)        | Local payment runtime for agents with owner-set spending limits and per-command approval   |
+| Name                                                                                 | Stars                                                                        | Description                                                                                |
+| ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit)    | ![](https://img.shields.io/github/stars/microsoft/agent-governance-toolkit)  | Policy enforcement, zero-trust identity, and execution sandboxing for autonomous AI agents |
+| [Garak](https://github.com/NVIDIA/garak)                                             | ![](https://img.shields.io/github/stars/NVIDIA/garak)                        | LLM vulnerability scanner - probes for prompt injection, data leakage, and hallucination   |
+| [Presidio](https://github.com/data-privacy-stack/presidio)                           | ![](https://img.shields.io/github/stars/data-privacy-stack/presidio)         | PII detection, redaction, and anonymization across text, images, and structured data       |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails)                         | ![](https://img.shields.io/github/stars/guardrails-ai/guardrails)            | Output validation and guardrails for LLM responses                                         |
+| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)                         | ![](https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails)              | Programmable guardrails for LLM-based conversational systems                               |
+| [sofagent](https://github.com/KongFangXun/sofagent)                                  | ![](https://img.shields.io/github/stars/KongFangXun/sofagent)                | Commit-time audit harness for coding agents - git-diff rules, HMAC audit trail, rollback   |
+| [hermes-jailbench](https://github.com/hermes-labs-ai/hermes-jailbench)               | ![](https://img.shields.io/github/stars/hermes-labs-ai/hermes-jailbench)     | Deterministic jailbreak regression benchmark for known-pattern attacks                     |
+| [LintLang](https://github.com/hermes-labs-ai/lintlang)                               | ![](https://img.shields.io/github/stars/hermes-labs-ai/lintlang)             | Zero-LLM static analysis for agent configs, tool descriptions, and prompts                 |
+| [Little Canary](https://github.com/hermes-labs-ai/little-canary)                     | ![](https://img.shields.io/github/stars/hermes-labs-ai/little-canary)        | Sacrificial-canary prompt-injection preflight (block / flag / pass)                        |
+| [AffixIO](https://github.com/AffixIO/SDK)                                            | ![](https://img.shields.io/github/stars/AffixIO/SDK)                         | Policy gate for agent tool calls with signed allow or deny decisions, verified offline     |
+| [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                    | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                   | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
+| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)                 | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)         | Local payment runtime for agents with owner-set spending limits and per-command approval   |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | ![](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer) | Offline scanner that finds and fixes reliability gaps in agent and MCP code                |
 
 ### 🔌 Protocols
 
@@ -311,6 +321,7 @@ Open protocols and implementations for agent-to-tool and agent-to-agent interope
 | [MCP Servers](https://github.com/modelcontextprotocol/servers)                         | ![](https://img.shields.io/github/stars/modelcontextprotocol/servers)              | Official collection of reference MCP server implementations                             |
 | [A2A](https://github.com/a2aproject/A2A)                                               | ![](https://img.shields.io/github/stars/a2aproject/A2A)                            | Open protocol started by Google for agent-to-agent communication across frameworks      |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp)                                        | ![](https://img.shields.io/github/stars/PrefectHQ/fastmcp)                         | Pythonic framework for building MCP servers and clients                                 |
+| [AGENTS.md](https://github.com/agentsmd/agents.md)                                     | ![](https://img.shields.io/github/stars/agentsmd/agents.md)                        | Open format for giving coding agents project-specific instructions                      |
 
 ---
 
@@ -320,20 +331,21 @@ Key research papers, benchmarks, and surveys on AI agents.
 
 ### 📄 Papers
 
-| Title                                                                   | Link                                                | Description                                                                                                     |
-| ----------------------------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| The Rise of LLM-Based Agents                                            | [arXiv](https://arxiv.org/abs/2309.07864)           | Comprehensive survey on LLM-based agents                                                                        |
-| Tool Learning with Foundation Models                                    | [arXiv](https://arxiv.org/abs/2304.08354)           | Tool usage in AI agents                                                                                         |
-| Multi-Agent Collaboration                                               | [arXiv](https://arxiv.org/abs/2308.08262)           | Collaboration in multi-agent systems                                                                            |
-| Large Language Model based Multi-Agents                                 | [arXiv](https://arxiv.org/abs/2312.01845)           | Survey of progress and challenges                                                                               |
-| Agentic AI Systems                                                      | [arXiv](https://arxiv.org/abs/2401.08231)           | Components and applications of agentic AI                                                                       |
-| A Survey on LLM-based Autonomous Agents                                 | [arXiv](https://arxiv.org/abs/2308.11432)           | Focus on autonomous LLM agents                                                                                  |
-| OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents | [arXiv](https://arxiv.org/abs/2504.16918)           | Four-agent pipeline with bandit scheduling turns optimization problems into solver code                         |
-| Training Agents to Evolve with Their Harness (HAT)                      | [arXiv](https://arxiv.org/abs/2608.15763)           | Harness-aware training for a live-commerce agent, with evaluation on changing skills, tools, prompts, and hooks |
-| The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses   | [SSRN](https://ssrn.com/abstract=7186738)           | Control strategies, agentic RL, termination and recovery, skills, and harnesses around the agent loop           |
-| AgonAlpha: Autonomous Alpha Discovery                                   | [arXiv](https://arxiv.org/abs/2608.11250)           | Alpha-mining agents with an adversarial reviewer that re-runs and can veto results                              |
-| AutoSR: Automatic Symbolic Regression by Searching Research States      | [arXiv](https://arxiv.org/abs/2608.16876)           | Proposer and reviewer agents that search research states for symbolic regression                                |
-| What's Missing in Autonomous Research? A Systematization                | [DOI](https://doi.org/10.21203/rs.3.rs-10060294/v1) | Survey of 56 autonomous research systems on seven axes; only 4 gate paper-level claims before release           |
+| Title                                                                                      | Link                                                    | Description                                                                                                       |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| The Rise of LLM-Based Agents                                                               | [arXiv](https://arxiv.org/abs/2309.07864)               | Comprehensive survey on LLM-based agents                                                                          |
+| Tool Learning with Foundation Models                                                       | [arXiv](https://arxiv.org/abs/2304.08354)               | Tool usage in AI agents                                                                                           |
+| Multi-Agent Collaboration                                                                  | [arXiv](https://arxiv.org/abs/2308.08262)               | Collaboration in multi-agent systems                                                                              |
+| Large Language Model based Multi-Agents                                                    | [arXiv](https://arxiv.org/abs/2312.01845)               | Survey of progress and challenges                                                                                 |
+| Agentic AI Systems                                                                         | [arXiv](https://arxiv.org/abs/2401.08231)               | Components and applications of agentic AI                                                                         |
+| A Survey on LLM-based Autonomous Agents                                                    | [arXiv](https://arxiv.org/abs/2308.11432)               | Focus on autonomous LLM agents                                                                                    |
+| OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents                    | [arXiv](https://arxiv.org/abs/2504.16918)               | Four-agent pipeline with bandit scheduling turns optimization problems into solver code                           |
+| Training Agents to Evolve with Their Harness (HAT)                                         | [arXiv](https://arxiv.org/abs/2608.15763)               | Harness-aware training for a live-commerce agent, with evaluation on changing skills, tools, prompts, and hooks   |
+| The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses                      | [SSRN](https://ssrn.com/abstract=7186738)               | Control strategies, agentic RL, termination and recovery, skills, and harnesses around the agent loop             |
+| AgonAlpha: Autonomous Alpha Discovery                                                      | [arXiv](https://arxiv.org/abs/2608.11250)               | Alpha-mining agents with an adversarial reviewer that re-runs and can veto results                                |
+| AutoSR: Automatic Symbolic Regression by Searching Research States                         | [arXiv](https://arxiv.org/abs/2608.16876)               | Proposer and reviewer agents that search research states for symbolic regression                                  |
+| What's Missing in Autonomous Research? A Systematization                                   | [DOI](https://doi.org/10.21203/rs.3.rs-10060294/v1)     | Survey of 56 autonomous research systems on seven axes; only 4 gate paper-level claims before release             |
+| Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime | [DOI](https://doi.org/10.20944/preprints202603.1756.v2) | Control, agency, and runtime (CAR) view of the agent harness, with an audit of 63 works and HarnessCard reporting |
 
 ### 📊 Benchmarks
 
@@ -354,12 +366,13 @@ Join the conversation and stay updated on AI agent developments.
 
 ### 👥 Communities
 
-| Name                | Link                                                       | Description                                          |
-| ------------------- | ---------------------------------------------------------- | ---------------------------------------------------- |
-| LangChain Community | [Discord](https://discord.gg/langchain)                    | Active developer community                           |
-| AutoGen Discussions | [GitHub](https://github.com/microsoft/autogen/discussions) | Microsoft AutoGen community forum                    |
-| AgentOps Discord    | [Join](https://discord.gg/agentops)                        | Developer space for observability and testing agents |
-| Letta AI Community  | [Discord](https://discord.gg/letta)                        | Discussions on adaptive memory in AI agents          |
+| Name                  | Link                                                       | Description                                            |
+| --------------------- | ---------------------------------------------------------- | ------------------------------------------------------ |
+| LangChain Community   | [Discord](https://discord.gg/langchain)                    | Active developer community                             |
+| AutoGen Discussions   | [GitHub](https://github.com/microsoft/autogen/discussions) | Microsoft AutoGen community forum                      |
+| AgentOps Discord      | [Join](https://discord.gg/agentops)                        | Developer space for observability and testing agents   |
+| Letta AI Community    | [Discord](https://discord.gg/letta)                        | Discussions on adaptive memory in AI agents            |
+| Agentic AI Foundation | [Website](https://aaif.io)                                 | Linux Foundation home of MCP, A2A, goose and AGENTS.md |
 
 ### 📰 Newsletters
 

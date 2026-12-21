@@ -2,11 +2,44 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-21
+
+- Added [A7s Builder](https://github.com/A7s-AI/a7s-builder) to 💻 Coding Agents
+- Added [Lobu](https://github.com/lobu-ai/lobu) to 🧠 Memory
+- Added [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) to 🔒 Security & Governance
+- Added [Android Phone Bridge](https://github.com/hsd221/android-phone-bridge) to Emerging
+- Added [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) to Emerging
+
+## 2026-12-18
+
+- Added [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) to Emerging
+
+## 2026-12-17
+
+- Updated [Cloud Alter Ego](https://github.com/SebastiaanBoon/alter-ego) link (repo moved)
+- Updated [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) link (repo moved)
+- Added [AgentBox](https://github.com/madarco/agentbox) to 💻 Coding Agents
+- Added [AION](https://github.com/ztxtech/aion) to Emerging
+- Added [Magic Hour Skills](https://github.com/magichourhq/skills) to Emerging
+- Added [ClickHouse Loom](https://github.com/ClickHouse/loom) to 🧠 Memory
+
+## 2026-12-16
+
+- Added [traceroot](https://github.com/traceroot-ai/traceroot) to 📈 Observability
+
+## 2026-12-15
+
+- Added [agentgateway](https://github.com/agentgateway/agentgateway) to 🚀 Deployment
+- Added [AGENTS.md](https://github.com/agentsmd/agents.md) to 🔌 Protocols
+- Added [QuantDinger](https://github.com/OpenByteInc/QuantDinger) to 🔬 Research Agents
+
 ## 2026-12-14
 
 - Added [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) to Emerging
 - Added [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) to 🎨 Creative Agents
 - Added [next-vibe](https://github.com/techfreaque/next-vibe) to Emerging
+- Added [Club Botguin](https://github.com/clubbotguin/clubbotguin) to Emerging
+- Added [agentest](https://github.com/srpadmanabhuni/agentest) to 📊 Evaluation
 
 ## 2026-12-13
 
