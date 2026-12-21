@@ -8,6 +8,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Lobu](https://github.com/lobu-ai/lobu) to 🧠 Memory
 - Added [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) to 🔒 Security & Governance
 - Added [Android Phone Bridge](https://github.com/hsd221/android-phone-bridge) to Emerging
+- Added [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) to Emerging
 
 ## 2026-12-18
 
