@@ -10,6 +10,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Android Phone Bridge](https://github.com/hsd221/android-phone-bridge) to Emerging
 - Added [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) to Emerging
 - Added [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) to Emerging
+- Added [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) to Emerging
 
 ## 2026-12-18
 
