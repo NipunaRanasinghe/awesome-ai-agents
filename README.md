@@ -153,6 +153,7 @@ Agents designed for specific tasks or industries.
 | [Omnigent](https://github.com/omnigent-ai/omnigent)                   | ![](https://img.shields.io/github/stars/omnigent-ai/omnigent)               | Runs Claude Code, Codex, Cursor and custom agents behind one interface           |
 | [Frink](https://github.com/benord-labs/frink)                         | ![](https://img.shields.io/github/stars/benord-labs/frink)                  | Desktop-first app for parallel agents and custom workflows                       |
 | [AgentBox](https://github.com/madarco/agentbox)                       | ![](https://img.shields.io/github/stars/madarco/agentbox)                   | Runs coding agents in parallel in isolated containers or VMs, local or cloud     |
+| [A7s Builder](https://github.com/A7s-AI/a7s-builder)                  | ![](https://img.shields.io/github/stars/A7s-AI/a7s-builder)                 | Full-stack AI product builder for coding agents on Cloudflare (Workers, D1, R2)  |
 
 ### 🔬 Research Agents
 
@@ -179,6 +180,7 @@ Agents designed for specific tasks or industries.
 | [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)                               | ![](https://img.shields.io/github/stars/jangtrinh/design-os-3d-blender)                     | MCP server and agent skill for building parametric 3D parts in headless Blender       |
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills)                                | ![](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills)                      | Coding-agent skills and visual QA harness for Three.js and WebGL scenes               |
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for technical SEO audits, structured data and AI-search visibility |
+| [motion-skills](https://github.com/iart-ai/motion-skills)                                               | ![](https://img.shields.io/github/stars/iart-ai/motion-skills)                              | Agent skills for making motion graphics, animation and video with coding agents       |
 
 ### 🌐 Web & Computer Use Agents
 
@@ -249,6 +251,7 @@ Tools and systems for managing AI agents.
 | [SuperLocalMemory](https://github.com/qualixar/superlocalmemory)       | ![](https://img.shields.io/github/stars/qualixar/superlocalmemory)       | Local-first governed memory shared across Claude Code, Codex, Cursor and any MCP client |
 | [deja-vu](https://github.com/vshulcz/deja-vu)                          | ![](https://img.shields.io/github/stars/vshulcz/deja-vu)                 | Local cross-session memory, search, file recovery, and MCP server for 43 coding agents  |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom)                  | ![](https://img.shields.io/github/stars/ClickHouse/loom)                 | Self-hosted MCP memory for coding agents that flags lessons when linked code changes    |
+| [Lobu](https://github.com/lobu-ai/lobu)                                | ![](https://img.shields.io/github/stars/lobu-ai/lobu)                    | Context layer and ontology so agents share the same company entities and metrics        |
 
 ### 📊 Evaluation
 
@@ -292,20 +295,21 @@ Tracing, monitoring, and debugging tools for agents in production.
 
 ### 🔒 Security & Governance
 
-| Name                                                                              | Stars                                                                       | Description                                                                                |
-| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) | ![](https://img.shields.io/github/stars/microsoft/agent-governance-toolkit) | Policy enforcement, zero-trust identity, and execution sandboxing for autonomous AI agents |
-| [Garak](https://github.com/NVIDIA/garak)                                          | ![](https://img.shields.io/github/stars/NVIDIA/garak)                       | LLM vulnerability scanner - probes for prompt injection, data leakage, and hallucination   |
-| [Presidio](https://github.com/data-privacy-stack/presidio)                        | ![](https://img.shields.io/github/stars/data-privacy-stack/presidio)        | PII detection, redaction, and anonymization across text, images, and structured data       |
-| [Guardrails AI](https://github.com/guardrails-ai/guardrails)                      | ![](https://img.shields.io/github/stars/guardrails-ai/guardrails)           | Output validation and guardrails for LLM responses                                         |
-| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)                      | ![](https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails)             | Programmable guardrails for LLM-based conversational systems                               |
-| [sofagent](https://github.com/KongFangXun/sofagent)                               | ![](https://img.shields.io/github/stars/KongFangXun/sofagent)               | Commit-time audit harness for coding agents - git-diff rules, HMAC audit trail, rollback   |
-| [hermes-jailbench](https://github.com/hermes-labs-ai/hermes-jailbench)            | ![](https://img.shields.io/github/stars/hermes-labs-ai/hermes-jailbench)    | Deterministic jailbreak regression benchmark for known-pattern attacks                     |
-| [LintLang](https://github.com/hermes-labs-ai/lintlang)                            | ![](https://img.shields.io/github/stars/hermes-labs-ai/lintlang)            | Zero-LLM static analysis for agent configs, tool descriptions, and prompts                 |
-| [Little Canary](https://github.com/hermes-labs-ai/little-canary)                  | ![](https://img.shields.io/github/stars/hermes-labs-ai/little-canary)       | Sacrificial-canary prompt-injection preflight (block / flag / pass)                        |
-| [AffixIO](https://github.com/AffixIO/SDK)                                         | ![](https://img.shields.io/github/stars/AffixIO/SDK)                        | Policy gate for agent tool calls with signed allow or deny decisions, verified offline     |
-| [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                 | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                  | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
-| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)              | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)        | Local payment runtime for agents with owner-set spending limits and per-command approval   |
+| Name                                                                                 | Stars                                                                        | Description                                                                                |
+| ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit)    | ![](https://img.shields.io/github/stars/microsoft/agent-governance-toolkit)  | Policy enforcement, zero-trust identity, and execution sandboxing for autonomous AI agents |
+| [Garak](https://github.com/NVIDIA/garak)                                             | ![](https://img.shields.io/github/stars/NVIDIA/garak)                        | LLM vulnerability scanner - probes for prompt injection, data leakage, and hallucination   |
+| [Presidio](https://github.com/data-privacy-stack/presidio)                           | ![](https://img.shields.io/github/stars/data-privacy-stack/presidio)         | PII detection, redaction, and anonymization across text, images, and structured data       |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails)                         | ![](https://img.shields.io/github/stars/guardrails-ai/guardrails)            | Output validation and guardrails for LLM responses                                         |
+| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)                         | ![](https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails)              | Programmable guardrails for LLM-based conversational systems                               |
+| [sofagent](https://github.com/KongFangXun/sofagent)                                  | ![](https://img.shields.io/github/stars/KongFangXun/sofagent)                | Commit-time audit harness for coding agents - git-diff rules, HMAC audit trail, rollback   |
+| [hermes-jailbench](https://github.com/hermes-labs-ai/hermes-jailbench)               | ![](https://img.shields.io/github/stars/hermes-labs-ai/hermes-jailbench)     | Deterministic jailbreak regression benchmark for known-pattern attacks                     |
+| [LintLang](https://github.com/hermes-labs-ai/lintlang)                               | ![](https://img.shields.io/github/stars/hermes-labs-ai/lintlang)             | Zero-LLM static analysis for agent configs, tool descriptions, and prompts                 |
+| [Little Canary](https://github.com/hermes-labs-ai/little-canary)                     | ![](https://img.shields.io/github/stars/hermes-labs-ai/little-canary)        | Sacrificial-canary prompt-injection preflight (block / flag / pass)                        |
+| [AffixIO](https://github.com/AffixIO/SDK)                                            | ![](https://img.shields.io/github/stars/AffixIO/SDK)                         | Policy gate for agent tool calls with signed allow or deny decisions, verified offline     |
+| [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                    | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                   | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
+| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)                 | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)         | Local payment runtime for agents with owner-set spending limits and per-command approval   |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | ![](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer) | Offline scanner that finds and fixes reliability gaps in agent and MCP code                |
 
 ### 🔌 Protocols
 
