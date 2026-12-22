@@ -231,6 +231,7 @@ Frameworks for building real-time voice and conversational AI agents.
 | [LiveKit Agents](https://github.com/livekit/agents)             | ![](https://img.shields.io/github/stars/livekit/agents)              | Framework for real-time voice AI agents with WebRTC transport, built on LiveKit         |
 | [TEN Framework](https://github.com/TEN-framework/ten-framework) | ![](https://img.shields.io/github/stars/TEN-framework/ten-framework) | Open-source framework for real-time conversational voice agents with multimodal support |
 | [PlaceCall](https://github.com/voygr-tech/placecall)            | ![](https://img.shields.io/github/stars/voygr-tech/placecall)        | Agent skill and remote MCP server that phone US businesses and return the call outcome  |
+| [AI Video Chat WebRTC Probe](https://github.com/tengbot/aivideochat-webrtc-probe) | ![](https://img.shields.io/github/stars/tengbot/aivideochat-webrtc-probe) | Lightweight browser WebRTC latency and readiness probe for real-time AI voice & video calls ([aivideochat.im](https://aivideochat.im/)) |
 
 ---
 
