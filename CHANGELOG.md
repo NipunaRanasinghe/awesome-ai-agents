@@ -9,6 +9,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Superagent](https://github.com/pungme/superagent-desktop) to Emerging
 - Added [Vesper](https://github.com/Kernel-Hunter/vesper) to Emerging
 - Added [Fork](https://github.com/moxclaw/fork-skill) to Emerging
+- Added [Thoth](https://github.com/SeeleAI/Thoth) to 🌟 Core Frameworks
 
 ## 2026-12-21
 
