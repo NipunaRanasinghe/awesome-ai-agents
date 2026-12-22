@@ -2,6 +2,12 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-22
+
+- Added [RocketRide](https://github.com/rocketride-org/rocketride-server) to 🌟 Core Frameworks
+- Added [ROZO Checkout](https://github.com/RozoAI/rozo-checkout-skill) to Emerging
+- Added [Superagent](https://github.com/pungme/superagent-desktop) to Emerging
+
 ## 2026-12-21
 
 - Added [A7s Builder](https://github.com/A7s-AI/a7s-builder) to 💻 Coding Agents
