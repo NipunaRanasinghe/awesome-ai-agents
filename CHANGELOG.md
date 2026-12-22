@@ -8,6 +8,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [ROZO Checkout](https://github.com/RozoAI/rozo-checkout-skill) to Emerging
 - Added [Superagent](https://github.com/pungme/superagent-desktop) to Emerging
 - Added [Vesper](https://github.com/Kernel-Hunter/vesper) to Emerging
+- Added [Fork](https://github.com/moxclaw/fork-skill) to Emerging
 
 ## 2026-12-21
 
