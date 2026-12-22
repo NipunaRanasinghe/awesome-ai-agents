@@ -7,6 +7,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [RocketRide](https://github.com/rocketride-org/rocketride-server) to 🌟 Core Frameworks
 - Added [ROZO Checkout](https://github.com/RozoAI/rozo-checkout-skill) to Emerging
 - Added [Superagent](https://github.com/pungme/superagent-desktop) to Emerging
+- Added [Vesper](https://github.com/Kernel-Hunter/vesper) to Emerging
 
 ## 2026-12-21
 
