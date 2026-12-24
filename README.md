@@ -114,6 +114,7 @@ Frameworks for building and managing AI agents.
 | [kwant](https://github.com/alexsergivan/kwant)                             | ![](https://img.shields.io/github/stars/alexsergivan/kwant)               | Self-hosted team of AI bots in one Rust binary with SQLite: @mention handoffs, scheduled and webhook routines, approval before risky steps                                     |
 | [RocketRide](https://github.com/rocketride-org/rocketride-server)          | ![](https://img.shields.io/github/stars/rocketride-org/rocketride-server) | Open source AI meta-harness: build, test and run AI agents in production, with any model                                                                                       |
 | [Thoth](https://github.com/SeeleAI/Thoth)                                  | ![](https://img.shields.io/github/stars/SeeleAI/Thoth)                    | Coordinates research agents with persistent work queues, experiment tracking and a local dashboard                                                                             |
+| [Alook](https://github.com/alookai/alook)                                  | ![](https://img.shields.io/github/stars/alookai/alook)                    | Open-source workspace where humans and local AI agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared rooms, channels, and DMs                                   |
 
 [agentlas-stars]: https://img.shields.io/github/stars/agentlas-ai/Agentlas-OS
 
