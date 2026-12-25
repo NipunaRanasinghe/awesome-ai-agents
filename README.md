@@ -324,6 +324,7 @@ Open protocols and implementations for agent-to-tool and agent-to-agent interope
 | [A2A](https://github.com/a2aproject/A2A)                                               | ![](https://img.shields.io/github/stars/a2aproject/A2A)                            | Open protocol started by Google for agent-to-agent communication across frameworks      |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp)                                        | ![](https://img.shields.io/github/stars/PrefectHQ/fastmcp)                         | Pythonic framework for building MCP servers and clients                                 |
 | [AGENTS.md](https://github.com/agentsmd/agents.md)                                     | ![](https://img.shields.io/github/stars/agentsmd/agents.md)                        | Open format for giving coding agents project-specific instructions                      |
+| [SeedTopic MCP](https://seedtopic.com/api-docs) | ![](https://img.shields.io/github/stars/Pocketaigc/seedtopic-mcp) | OpenAPI 3.1 REST API and zero-dependency Python stdio MCP server for automated subreddit rule pre-check and logged-out Reddit visibility verification |
 
 ---
 
