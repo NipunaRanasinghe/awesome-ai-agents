@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-25
+
+- Added [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) to Emerging
+
 ## 2026-12-22
 
 - Added [RocketRide](https://github.com/rocketride-org/rocketride-server) to 🌟 Core Frameworks
