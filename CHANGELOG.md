@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-25
 
 - Added [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) to Emerging
+- Added [Superaligned](https://github.com/superaligned-to/superaligned) to Emerging
 
 ## 2026-12-22
 
