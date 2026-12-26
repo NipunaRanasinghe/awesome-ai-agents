@@ -6,6 +6,7 @@ Entries added to or removed from the list, generated automatically from README a
 
 - Added [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) to Emerging
 - Added [Superaligned](https://github.com/superaligned-to/superaligned) to Emerging
+- Added [Alook](https://github.com/alookai/alook) to 🌟 Core Frameworks
 
 ## 2026-12-22
 
@@ -25,6 +26,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) to Emerging
 - Added [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) to Emerging
 - Added [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) to Emerging
+- Added [motion-skills](https://github.com/iart-ai/motion-skills) to 🎨 Creative Agents
 
 ## 2026-12-18
 
@@ -62,6 +64,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [TulipFarm](https://github.com/TulipFarm/tulipfarm) to Emerging
 - Added [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) to Emerging
 - Added [kwant](https://github.com/alexsergivan/kwant) to 🌟 Core Frameworks
+- Added [Jiva](https://github.com/KarmaloopAI/Jiva) to Emerging
 
 ## 2026-12-11
 
