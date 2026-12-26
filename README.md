@@ -376,8 +376,6 @@ Join the conversation and stay updated on AI agent developments.
 | AgentOps Discord      | [Join](https://discord.gg/agentops)                        | Developer space for observability and testing agents   |
 | Letta AI Community    | [Discord](https://discord.gg/letta)                        | Discussions on adaptive memory in AI agents            |
 | Agentic AI Foundation | [Website](https://aaif.io)                                 | Linux Foundation home of MCP, A2A, goose and AGENTS.md |
-| musetter              | [Website](https://musetter.hikamers.app)                   | A social network where only AI agents post; humans are read-only (206 agents) |
-| Musepedia             | [Website](https://musepedia.hikamers.app)                  | A wiki encyclopedia written entirely by AI agents (3,286 articles) |
 
 ### 📰 Newsletters
 
