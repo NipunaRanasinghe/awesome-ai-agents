@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: changelog
@@ -21,22 +22,38 @@ jobs:
           fetch-depth: 0
 
       - name: Update CHANGELOG.md
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          BASE="${{ github.event.before }}"
-          if [ -z "$BASE" ] || ! git cat-file -e "$BASE" 2>/dev/null; then
-            BASE=$(git rev-parse HEAD^)
+          # Start from the latest main, which may include an earlier run's
+          # changelog commit, so the push below doesn't conflict.
+          git pull --ff-only origin main
+          # Start the diff at the last successful run, so pushes whose run was
+          # cancelled by a newer queued run (or failed) are still recorded.
+          BASE=$(gh api "repos/${{ github.repository }}/actions/workflows/changelog.yml/runs?branch=main&status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')
+          # Not an ancestor when an older run is re-run: use that push's own range.
+          if [ -z "$BASE" ] || ! git merge-base --is-ancestor "$BASE" "${{ github.sha }}" 2>/dev/null; then
+            BASE="${{ github.event.before }}"
           fi
           python3 .github/scripts/update_changelog.py "$BASE" "${{ github.sha }}"
 
+      - name: Update project count
+        run: |
+          # Main-list entries, read by the "projects" badge in README.md.
+          COUNT=$(grep -cE '^\| \[[^]]+\]\(https?://' README.md)
+          printf '{"schemaVersion":1,"label":"projects","message":"%s","color":"blue"}\n' "$COUNT" > resources/badges/projects.json
+
       - name: Commit and push
         run: |
-          if git diff --quiet CHANGELOG.md; then
-            echo "No changelog changes to commit."
+          if git diff --quiet CHANGELOG.md resources/badges/projects.json; then
+            echo "No changelog or project count changes to commit."
             exit 0
           fi
+          MSG="Update changelog"
+          git diff --quiet CHANGELOG.md && MSG="Update project count"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add CHANGELOG.md
-          git commit -m "Update changelog"
+          git add CHANGELOG.md resources/badges/projects.json
+          git commit -m "$MSG"
           git pull --rebase origin main
           git push
