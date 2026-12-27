@@ -157,6 +157,7 @@ Agents designed for specific tasks or industries.
 | [Frink](https://github.com/benord-labs/frink)                         | ![](https://img.shields.io/github/stars/benord-labs/frink)                  | Desktop-first app for parallel agents and custom workflows                       |
 | [AgentBox](https://github.com/madarco/agentbox)                       | ![](https://img.shields.io/github/stars/madarco/agentbox)                   | Runs coding agents in parallel in isolated containers or VMs, local or cloud     |
 | [A7s Builder](https://github.com/A7s-AI/a7s-builder)                  | ![](https://img.shields.io/github/stars/A7s-AI/a7s-builder)                 | Full-stack AI product builder for coding agents on Cloudflare (Workers, D1, R2)  |
+| [Plex AI](https://github.com/pnetcloud/plex-ai) | ![](https://img.shields.io/github/stars/pnetcloud/plex-ai) | Configures coding agent teams with per-role model profiles and validates task handoffs. |
 
 ### 🔬 Research Agents
 
