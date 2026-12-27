@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-27
+
+- Added [AgentRedactor](https://github.com/Negative-Star-Innovators/AgentRedactor) to Emerging
+
 ## 2026-12-26
 
 - Added [MartLLM](https://github.com/AL-Global-Org/martllm) to Emerging
