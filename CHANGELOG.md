@@ -7,6 +7,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [AgentRedactor](https://github.com/Negative-Star-Innovators/AgentRedactor) to Emerging
 - Added [ViralForge](https://github.com/fendouai/ViralForge) to 🎨 Creative Agents
 - Added [Nuttle](https://github.com/shiyue1250/nuttle) to Emerging
+- Added [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) to Emerging
 
 ## 2026-12-26
 
