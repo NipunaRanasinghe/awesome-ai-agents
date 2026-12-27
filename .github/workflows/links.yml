@@ -18,6 +18,7 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           fail: false
+          args: --verbose --no-progress --exclude-path CHANGELOG.md './**/*.md'
 
       - name: Find existing report issue
         id: existing
