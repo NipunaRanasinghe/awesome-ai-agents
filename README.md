@@ -170,8 +170,7 @@ Agents designed for specific tasks or industries.
 | [Caesar](https://github.com/jasonzliang/caesar-agent)           | ![](https://img.shields.io/github/stars/jasonzliang/caesar-agent)   | Builds a knowledge graph while exploring the web, then refines drafts via adversarial synthesis                            |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift)             | ![](https://img.shields.io/github/stars/ZhuLinsen/alphasift)        | Multi-market equity research agent with deterministic red-flag cap, walk-forward validation, and 14-tool STDIO MCP         |
 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger)       | ![](https://img.shields.io/github/stars/OpenByteInc/QuantDinger)    | Self-hosted financial research platform for agents to study market factors and test Python strategies against a baseline   |
-
-| [HumanPen Skill](https://github.com/humanpen/humanpen-skill)             | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)             | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service                                                                |
+| [HumanPen Skill](https://github.com/humanpen/humanpen-skill)    | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)    | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service           |
 
 ### 🎨 Creative Agents
 
