@@ -172,6 +172,7 @@ Agents designed for specific tasks or industries.
 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger)       | ![](https://img.shields.io/github/stars/OpenByteInc/QuantDinger)    | Self-hosted financial research platform for agents to study market factors and test Python strategies against a baseline   |
 
 | [HumanPen Skill](https://github.com/humanpen/humanpen-skill)             | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)             | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service                                                                |
+- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and element-by-element claim-chart tool across 7.2M US (1976+) and EP (Dec 1978+) patents with a free no-key remote MCP server (`https://iptorch.com/mcp/open`).
 
 ### 🎨 Creative Agents
 
