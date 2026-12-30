@@ -184,7 +184,8 @@ Agents designed for specific tasks or industries.
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for technical SEO audits, structured data and AI-search visibility |
 | [motion-skills](https://github.com/iart-ai/motion-skills)                                               | ![](https://img.shields.io/github/stars/iart-ai/motion-skills)                              | Agent skills for making motion graphics, animation and video with coding agents       |
 | [ViralForge](https://github.com/fendouai/ViralForge)                                                    | ![](https://img.shields.io/github/stars/fendouai/ViralForge)                                | Video structure analysis and editable project tools for agents                        |
-| [SECTOR ZERO](https://github.com/gorbenborgen-maker/sector-zero) | | Autonomous 2.5D post-nuclear bunker survival simulator powered by local Ollama + Utility AI, featuring double-entry resource conservation, dynamic lighting, council trials with room alibis, and God Mode. |
+| [SECTOR ZERO](https://github.com/gorbenborgen-maker/sector-zero) | ![](https://img.shields.io/github/stars/gorbenborgen-maker/sector-zero) | Autonomous 2.5D post-nuclear bunker survival simulator powered by local Ollama + Utility AI, featuring double-entry resource conservation, dynamic lighting, council trials with room alibis, and God Mode. |
+
 ### 🌐 Web & Computer Use Agents
 
 | Name                                                                      | Stars                                                                     | Description                                                                                                      |
