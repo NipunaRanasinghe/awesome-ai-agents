@@ -255,7 +255,7 @@ Tools and systems for managing AI agents.
 | [deja-vu](https://github.com/vshulcz/deja-vu)                          | ![](https://img.shields.io/github/stars/vshulcz/deja-vu)                 | Local cross-session memory, search, file recovery, and MCP server for 43 coding agents  |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom)                  | ![](https://img.shields.io/github/stars/ClickHouse/loom)                 | Self-hosted MCP memory for coding agents that flags lessons when linked code changes    |
 | [Lobu](https://github.com/lobu-ai/lobu)                                | ![](https://img.shields.io/github/stars/lobu-ai/lobu)                    | Context layer and ontology so agents share the same company entities and metrics        |
-| [QuoteMem](https://github.com/QuoteMem/QuoteMem) | ![](https://img.shields.io/github/stars/QuoteMem/QuoteMem) | Stores agent memories with source quotes and a history of changes. |
+| [QuoteMem](https://github.com/QuoteMem/QuoteMem)                       | ![](https://img.shields.io/github/stars/QuoteMem/QuoteMem)               | Stores agent memories with source quotes and a history of changes                       |
 
 ### 📊 Evaluation
 
