@@ -9,6 +9,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) to Emerging
 - Added [TeamCraft](https://github.com/DiQiTech-AI/teamcraft) to Emerging
 - Added [Openpals](https://github.com/borjasolerme/Openpals) to Emerging
+- Added [QuoteMem](https://github.com/QuoteMem/QuoteMem) to 🧠 Memory
 
 ## 2026-12-27
 
