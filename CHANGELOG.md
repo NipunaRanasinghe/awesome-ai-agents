@@ -2,6 +2,118 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-30
+
+- Added [Dropify MCP](https://github.com/xozxro/dropify-mcp) to Emerging
+- Added [TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server) to Emerging
+- Added [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) to Emerging
+- Added [TeamCraft](https://github.com/DiQiTech-AI/teamcraft) to Emerging
+
+## 2026-12-27
+
+- Added [AgentRedactor](https://github.com/Negative-Star-Innovators/AgentRedactor) to Emerging
+- Added [ViralForge](https://github.com/fendouai/ViralForge) to 🎨 Creative Agents
+- Added [Nuttle](https://github.com/shiyue1250/nuttle) to Emerging
+- Added [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) to Emerging
+
+## 2026-12-26
+
+- Added [MartLLM](https://github.com/AL-Global-Org/martllm) to Emerging
+- Added [OmegaStar](https://github.com/itsfutsy/OmegaStar) to Emerging
+- Added [SignalCheckerHQ MCP](https://github.com/signalcheckerhq/mcp-server) to Emerging
+
+## 2026-12-25
+
+- Added [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) to Emerging
+- Added [Superaligned](https://github.com/superaligned-to/superaligned) to Emerging
+- Added [Alook](https://github.com/alookai/alook) to 🌟 Core Frameworks
+
+## 2026-12-22
+
+- Added [RocketRide](https://github.com/rocketride-org/rocketride-server) to 🌟 Core Frameworks
+- Added [ROZO Checkout](https://github.com/RozoAI/rozo-checkout-skill) to Emerging
+- Added [Superagent](https://github.com/pungme/superagent-desktop) to Emerging
+- Added [Vesper](https://github.com/Kernel-Hunter/vesper) to Emerging
+- Added [Fork](https://github.com/moxclaw/fork-skill) to Emerging
+- Added [Thoth](https://github.com/SeeleAI/Thoth) to 🌟 Core Frameworks
+
+## 2026-12-21
+
+- Added [A7s Builder](https://github.com/A7s-AI/a7s-builder) to 💻 Coding Agents
+- Added [Lobu](https://github.com/lobu-ai/lobu) to 🧠 Memory
+- Added [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) to 🔒 Security & Governance
+- Added [Android Phone Bridge](https://github.com/hsd221/android-phone-bridge) to Emerging
+- Added [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) to Emerging
+- Added [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) to Emerging
+- Added [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) to Emerging
+- Added [motion-skills](https://github.com/iart-ai/motion-skills) to 🎨 Creative Agents
+
+## 2026-12-18
+
+- Added [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) to Emerging
+
+## 2026-12-17
+
+- Updated [Cloud Alter Ego](https://github.com/SebastiaanBoon/alter-ego) link (repo moved)
+- Updated [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) link (repo moved)
+- Added [AgentBox](https://github.com/madarco/agentbox) to 💻 Coding Agents
+- Added [AION](https://github.com/ztxtech/aion) to Emerging
+- Added [Magic Hour Skills](https://github.com/magichourhq/skills) to Emerging
+- Added [ClickHouse Loom](https://github.com/ClickHouse/loom) to 🧠 Memory
+
+## 2026-12-16
+
+- Added [traceroot](https://github.com/traceroot-ai/traceroot) to 📈 Observability
+
+## 2026-12-15
+
+- Added [agentgateway](https://github.com/agentgateway/agentgateway) to 🚀 Deployment
+- Added [AGENTS.md](https://github.com/agentsmd/agents.md) to 🔌 Protocols
+- Added [QuantDinger](https://github.com/OpenByteInc/QuantDinger) to 🔬 Research Agents
+
+## 2026-12-14
+
+- Added [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) to Emerging
+- Added [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) to 🎨 Creative Agents
+- Added [next-vibe](https://github.com/techfreaque/next-vibe) to Emerging
+- Added [Club Botguin](https://github.com/clubbotguin/clubbotguin) to Emerging
+- Added [agentest](https://github.com/srpadmanabhuni/agentest) to 📊 Evaluation
+
+## 2026-12-13
+
+- Added [TulipFarm](https://github.com/TulipFarm/tulipfarm) to Emerging
+- Added [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) to Emerging
+- Added [kwant](https://github.com/alexsergivan/kwant) to 🌟 Core Frameworks
+- Added [Jiva](https://github.com/KarmaloopAI/Jiva) to Emerging
+
+## 2026-12-11
+
+- Added [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) to 🎨 Creative Agents
+- Added [Ailoy](https://github.com/brekkylab/ailoy) to 🌟 Core Frameworks
+- Added [ProPR](https://github.com/integry/propr) to 💻 Coding Agents
+- Added [FastTrade AI](https://github.com/kingabzpro/FastTrade-AI) to Emerging
+- Added [Cowork](https://github.com/slashman413/cowork) to Emerging
+- Added [ValorBrain CLI](https://github.com/ValorBrain/valorbrain-cli) to Emerging
+- Added [Currency Agent](https://github.com/AllRates-Today/currency-agent) to Emerging
+
+## 2026-12-10
+
+- Added [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) to Emerging
+- Added [Frink](https://github.com/benord-labs/frink) to 💻 Coding Agents
+- Added [swrm](https://github.com/surlymochan/swrm) to Emerging
+
+## 2026-12-09
+
+- Added [OpenMausBot](https://github.com/milind-soni/OpenMausBot) to 🌐 Web & Computer Use Agents
+- Added [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) to 🎨 Creative Agents
+- Added [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) to Emerging
+
+## 2026-12-08
+
+- Added [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk) to 🚀 Deployment
+- Added [Keenable MCP](https://github.com/keenableai/keenable-mcp) to Emerging
+- Added [LogBrew MCP](https://github.com/LogBrewCo/mcp) to Emerging
+
 ## 2026-12-04
 
 - Added [HumanPen Skill](https://github.com/humanpen/humanpen-skill) to 🔬 Research Agents
