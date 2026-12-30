@@ -8,6 +8,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server) to Emerging
 - Added [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) to Emerging
 - Added [TeamCraft](https://github.com/DiQiTech-AI/teamcraft) to Emerging
+- Added [Openpals](https://github.com/borjasolerme/Openpals) to Emerging
 
 ## 2026-12-27
 
