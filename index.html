@@ -723,6 +723,12 @@
     }
 
     const reachDirectory = () => $('directory').scrollIntoView();
+    // Rows get their real height only when they come near the screen, which moves the
+    // section below them. Jump without animation, and repeat while those rows are laid out.
+    function reachSubmit(frames = 20) {
+      $('submit').scrollIntoView({ behavior: 'instant' });
+      if (frames) requestAnimationFrame(() => reachSubmit(frames - 1));
+    }
     function choose(cat) {
       category = cat;
       render();
@@ -919,7 +925,7 @@
       if (hit('[data-open]')) return $(hit('[data-open]').dataset.open).showModal();
       if (hit('[data-copy]')) return copy(location.href, hit('[data-copy]'));
       if (hit('[data-toggle]')) { toggle(hit('[data-toggle]').dataset.toggle); return openDetails(openId); }
-      if (hit('[data-jump]')) { e.preventDefault(); return $(hit('[data-jump]').dataset.jump).scrollIntoView(); }
+      if (hit('[data-jump]')) { e.preventDefault(); return reachSubmit(); }
       if (hit('.skip')) { e.preventDefault(); $('directory').focus(); return; }
       if (hit('#reset')) {
         category = $('search').value = $('sort').value = $('lang').value = '';
@@ -934,7 +940,11 @@
     document.addEventListener('error', e => { // deleted accounts have no avatar
       if (e.target.matches?.('.avatar')) e.target.replaceWith(Object.assign(document.createElement('span'), { className: 'avatar' }));
     }, true);
-    $('details').addEventListener('close', () => { openId = ''; syncUrl(); });
+    $('details').addEventListener('close', () => {
+      if ($('details').open) return; // reopened for another entry before this event fired
+      openId = '';
+      syncUrl();
+    });
     $('tray-clear').addEventListener('click', () => { picked = []; renderTray(); });
     $('tray-open').addEventListener('click', openCompare);
     $('search').addEventListener('input', () => {
@@ -1025,13 +1035,15 @@
       if (start.project) openDetails(start.project.id);
       else if (picked.length > 1) openCompare();
       else if (start.filtered) reachDirectory();
-      else if (start.jump === 'submit' || start.jump === 'directory') $(start.jump).scrollIntoView();
+      else if (start.jump === 'submit') reachSubmit();
+      else if (start.jump === 'directory') reachDirectory();
       addEventListener('hashchange', () => {
         for (const d of document.querySelectorAll('dialog[open]')) d.close();
         const next = readUrl();
         render();
         renderTray();
         if (next.project) openDetails(next.project.id);
+        else if (picked.length > 1) openCompare();
       });
     }).catch(err => {
       console.error(err);
