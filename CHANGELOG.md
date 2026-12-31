@@ -10,6 +10,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [TranscriptFetch](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) to Emerging
 - Added [Evalkeeper](https://github.com/seanhudson/evalkeeper) to Emerging
 - Added [RunbookPilot](https://github.com/yuzhang-zhong/runbookpilot) to Emerging
+- Added [TestMu Embody](https://github.com/LambdaTest/embody) to 🚀 Deployment
 
 ## 2026-12-30
 
