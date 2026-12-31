@@ -11,6 +11,7 @@ Entries added to or removed from the list, generated automatically from README a
 - Added [Evalkeeper](https://github.com/seanhudson/evalkeeper) to Emerging
 - Added [RunbookPilot](https://github.com/yuzhang-zhong/runbookpilot) to Emerging
 - Added [TestMu Embody](https://github.com/LambdaTest/embody) to 🚀 Deployment
+- Added [OmniDoc MCP](https://github.com/lamg-Chen/omnidoc-mcp) to Emerging
 
 ## 2026-12-30
 
