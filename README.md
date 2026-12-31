@@ -381,9 +381,10 @@ Join the conversation and stay updated on AI agent developments.
 
 ### 📰 Newsletters
 
-| Name                        | Link                                                | Description                 |
-| --------------------------- | --------------------------------------------------- | --------------------------- |
-| The Batch (DeepLearning.AI) | [Subscribe](https://www.deeplearning.ai/the-batch/) | Weekly AI industry insights |
+| Name                        | Link                                                | Description                                                                                     |
+| --------------------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| The Batch (DeepLearning.AI) | [Subscribe](https://www.deeplearning.ai/the-batch/) | Weekly AI industry insights                                                                     |
+| AI Tools Radar Daily Brief  | [Subscribe](https://aitoolsradar.com/en/newsletter) | Daily AI news, model releases, and tool updates with original source links and a public archive |
 
 ---
 
