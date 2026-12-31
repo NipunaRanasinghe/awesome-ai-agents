@@ -6,6 +6,7 @@ Entries added to or removed from the list, generated automatically from README a
 
 - Added [FinHot MCP](https://github.com/wangdada8208/finhot-mcp) to Emerging
 - Added [Bowmark](https://github.com/bowmark-ai/plugin) to Emerging
+- Added [AI K-Stock Data (aikstockdata)](https://github.com/na77tech-creator/aikstockdata) to Emerging
 
 ## 2026-12-30
 
