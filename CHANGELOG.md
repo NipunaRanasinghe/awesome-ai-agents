@@ -5,6 +5,7 @@ Entries added to or removed from the list, generated automatically from README a
 ## 2026-12-31
 
 - Added [FinHot MCP](https://github.com/wangdada8208/finhot-mcp) to Emerging
+- Added [Bowmark](https://github.com/bowmark-ai/plugin) to Emerging
 
 ## 2026-12-30
 
