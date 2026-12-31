@@ -314,6 +314,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                    | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                   | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)                 | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)         | Local payment runtime for agents with owner-set spending limits and per-command approval   |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | ![](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer) | Offline scanner that finds and fixes reliability gaps in agent and MCP code                |
+| [Hadj Studio Automation Kit & Sentinel Quant OS](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) | ![](https://img.shields.io/github/stars/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) | Self-hosted, air-gapped, zero-data-retention AI operating systems and FastAPI/n8n security audit MCP tooling for US, UK, Canada, and EU hedge funds, M&A legal teams, family offices, and enterprise CTOs ($2,500/mo fixed institutional license, no discounts; MIT open-source kit available). |
 
 ### 🔌 Protocols
 
