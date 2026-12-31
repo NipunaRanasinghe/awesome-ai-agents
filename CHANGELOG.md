@@ -2,6 +2,15 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2026-12-30
+
+- Added [Dropify MCP](https://github.com/xozxro/dropify-mcp) to Emerging
+- Added [TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server) to Emerging
+- Added [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) to Emerging
+- Added [TeamCraft](https://github.com/DiQiTech-AI/teamcraft) to Emerging
+- Added [Openpals](https://github.com/borjasolerme/Openpals) to Emerging
+- Added [QuoteMem](https://github.com/QuoteMem/QuoteMem) to 🧠 Memory
+
 ## 2026-12-27
 
 - Added [AgentRedactor](https://github.com/Negative-Star-Innovators/AgentRedactor) to Emerging
