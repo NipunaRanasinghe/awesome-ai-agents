@@ -294,7 +294,6 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Agent Substrate](https://github.com/agent-substrate/substrate) | ![](https://img.shields.io/github/stars/agent-substrate/substrate) | Kubernetes runtime that runs agents in gVisor or microVM sandboxes and suspends idle ones         |
 | [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk)       | ![](https://img.shields.io/github/stars/buddy/sandbox-sdk)         | TypeScript SDK that creates isolated Ubuntu sandboxes in the Buddy.Works cloud and runs commands  |
 | [agentgateway](https://github.com/agentgateway/agentgateway)    | ![](https://img.shields.io/github/stars/agentgateway/agentgateway) | Proxy for routing, securing and observing agent traffic over MCP and A2A                          |
-
 | [9RouterX](https://github.com/yanstd888/9routerx) | ![](https://img.shields.io/github/stars/yanstd888/9routerx) | Single-binary Go self-hosted LLM gateway and token saver with embedded dashboard and OpenAI/Anthropic-compatible endpoints |
 
 ### 🔒 Security & Governance
