@@ -114,6 +114,7 @@ Frameworks for building and managing AI agents.
 | [kwant](https://github.com/alexsergivan/kwant)                             | ![](https://img.shields.io/github/stars/alexsergivan/kwant)               | Self-hosted team of AI bots in one Rust binary with SQLite: @mention handoffs, scheduled and webhook routines, approval before risky steps                                     |
 | [RocketRide](https://github.com/rocketride-org/rocketride-server)          | ![](https://img.shields.io/github/stars/rocketride-org/rocketride-server) | Open source AI meta-harness: build, test and run AI agents in production, with any model                                                                                       |
 | [Thoth](https://github.com/SeeleAI/Thoth)                                  | ![](https://img.shields.io/github/stars/SeeleAI/Thoth)                    | Coordinates research agents with persistent work queues, experiment tracking and a local dashboard                                                                             |
+| [Alook](https://github.com/alookai/alook)                                  | ![](https://img.shields.io/github/stars/alookai/alook)                    | Open-source workspace where humans and local AI agents (Claude Code, Codex, Cursor, OpenCode) collaborate in shared rooms, channels, and DMs                                   |
 
 [agentlas-stars]: https://img.shields.io/github/stars/agentlas-ai/Agentlas-OS
 
@@ -169,8 +170,7 @@ Agents designed for specific tasks or industries.
 | [Caesar](https://github.com/jasonzliang/caesar-agent)           | ![](https://img.shields.io/github/stars/jasonzliang/caesar-agent)   | Builds a knowledge graph while exploring the web, then refines drafts via adversarial synthesis                            |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift)             | ![](https://img.shields.io/github/stars/ZhuLinsen/alphasift)        | Multi-market equity research agent with deterministic red-flag cap, walk-forward validation, and 14-tool STDIO MCP         |
 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger)       | ![](https://img.shields.io/github/stars/OpenByteInc/QuantDinger)    | Self-hosted financial research platform for agents to study market factors and test Python strategies against a baseline   |
-
-| [HumanPen Skill](https://github.com/humanpen/humanpen-skill)             | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)             | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service                                                                |
+| [HumanPen Skill](https://github.com/humanpen/humanpen-skill)    | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill)    | Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service           |
 
 ### 🎨 Creative Agents
 
@@ -183,6 +183,7 @@ Agents designed for specific tasks or industries.
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills)                                | ![](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills)                      | Coding-agent skills and visual QA harness for Three.js and WebGL scenes               |
 | [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Claude Code plugin for technical SEO audits, structured data and AI-search visibility |
 | [motion-skills](https://github.com/iart-ai/motion-skills)                                               | ![](https://img.shields.io/github/stars/iart-ai/motion-skills)                              | Agent skills for making motion graphics, animation and video with coding agents       |
+| [ViralForge](https://github.com/fendouai/ViralForge)                                                    | ![](https://img.shields.io/github/stars/fendouai/ViralForge)                                | Video structure analysis and editable project tools for agents                        |
 
 ### 🌐 Web & Computer Use Agents
 
@@ -254,6 +255,7 @@ Tools and systems for managing AI agents.
 | [deja-vu](https://github.com/vshulcz/deja-vu)                          | ![](https://img.shields.io/github/stars/vshulcz/deja-vu)                 | Local cross-session memory, search, file recovery, and MCP server for 43 coding agents  |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom)                  | ![](https://img.shields.io/github/stars/ClickHouse/loom)                 | Self-hosted MCP memory for coding agents that flags lessons when linked code changes    |
 | [Lobu](https://github.com/lobu-ai/lobu)                                | ![](https://img.shields.io/github/stars/lobu-ai/lobu)                    | Context layer and ontology so agents share the same company entities and metrics        |
+| [QuoteMem](https://github.com/QuoteMem/QuoteMem)                       | ![](https://img.shields.io/github/stars/QuoteMem/QuoteMem)               | Stores agent memories with source quotes and a history of changes                       |
 
 ### 📊 Evaluation
 
@@ -295,6 +297,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk)       | ![](https://img.shields.io/github/stars/buddy/sandbox-sdk)         | TypeScript SDK that creates isolated Ubuntu sandboxes in the Buddy.Works cloud and runs commands  |
 | [agentgateway](https://github.com/agentgateway/agentgateway)    | ![](https://img.shields.io/github/stars/agentgateway/agentgateway) | Proxy for routing, securing and observing agent traffic over MCP and A2A                          |
 | [9RouterX](https://github.com/yanstd888/9routerx) | ![](https://img.shields.io/github/stars/yanstd888/9routerx) | Single-binary Go self-hosted LLM gateway and token saver with embedded dashboard and OpenAI/Anthropic-compatible endpoints |
+| [TestMu Embody](https://github.com/LambdaTest/embody)           | ![](https://img.shields.io/github/stars/LambdaTest/embody)         | Leases Macs, Linux VMs, emulators, simulators, and real phones to agents over MCP (paid service)  |
 
 ### 🔒 Security & Governance
 
@@ -313,6 +316,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                    | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                   | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)                 | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)         | Local payment runtime for agents with owner-set spending limits and per-command approval   |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | ![](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer) | Offline scanner that finds and fixes reliability gaps in agent and MCP code                |
+| [Rook](https://github.com/LambdaTest/rook)                                           | ![](https://img.shields.io/github/stars/LambdaTest/rook)                     | Proprietary CLI that scans agent configs and runs adversarial tests against live agents    |
 
 ### 🔌 Protocols
 
@@ -379,9 +383,10 @@ Join the conversation and stay updated on AI agent developments.
 
 ### 📰 Newsletters
 
-| Name                        | Link                                                | Description                 |
-| --------------------------- | --------------------------------------------------- | --------------------------- |
-| The Batch (DeepLearning.AI) | [Subscribe](https://www.deeplearning.ai/the-batch/) | Weekly AI industry insights |
+| Name                        | Link                                                | Description                                                                                     |
+| --------------------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| The Batch (DeepLearning.AI) | [Subscribe](https://www.deeplearning.ai/the-batch/) | Weekly AI industry insights                                                                     |
+| AI Tools Radar Daily Brief  | [Subscribe](https://aitoolsradar.com/en/newsletter) | Daily AI news, model releases, and tool updates with original source links and a public archive |
 
 ---
 
