@@ -204,6 +204,7 @@ Agents designed for specific tasks or industries.
 | [Oh My Android](https://github.com/ateymoori/oh-my-android)               | ![](https://img.shields.io/github/stars/ateymoori/oh-my-android)          | macOS app that runs the Android Emulator and exposes it to AI agents through a built-in MCP server               |
 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) | ![](https://img.shields.io/github/stars/firecrawl/firecrawl-mcp-server)   | Official Firecrawl MCP server for web search, scraping and crawling                                              |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot)                 | ![](https://img.shields.io/github/stars/milind-soni/OpenMausBot)          | Self-hosted chat app of AI bots, each a local Claude Code or Codex agent with its own cloud computer             |
+| [Saffron Browser](https://saffronbrowser.com) | — | Hosted browser automation and capture API over HTTPS and MCP with structured outputs, visual captures, and offline-verifiable Ed25519 execution receipts |
 
 ### 🗣️ Programming Language Agents
 
