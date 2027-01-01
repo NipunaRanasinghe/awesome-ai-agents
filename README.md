@@ -298,6 +298,8 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [agentgateway](https://github.com/agentgateway/agentgateway)    | ![](https://img.shields.io/github/stars/agentgateway/agentgateway) | Proxy for routing, securing and observing agent traffic over MCP and A2A                          |
 | [TestMu Embody](https://github.com/LambdaTest/embody)           | ![](https://img.shields.io/github/stars/LambdaTest/embody)         | Leases Macs, Linux VMs, emulators, simulators, and real phones to agents over MCP (paid service)  |
 
+| [9RouterX](https://github.com/yanstd888/9routerx) | ![](https://img.shields.io/github/stars/yanstd888/9routerx) | Single-binary Go self-hosted LLM gateway and token saver with embedded dashboard and OpenAI/Anthropic-compatible endpoints |
+
 ### 🔒 Security & Governance
 
 | Name                                                                                 | Stars                                                                        | Description                                                                                |
