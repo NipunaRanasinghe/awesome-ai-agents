@@ -352,6 +352,7 @@ Key research papers, benchmarks, and surveys on AI agents.
 | AutoSR: Automatic Symbolic Regression by Searching Research States                         | [arXiv](https://arxiv.org/abs/2608.16876)               | Proposer and reviewer agents that search research states for symbolic regression                                  |
 | What's Missing in Autonomous Research? A Systematization                                   | [DOI](https://doi.org/10.21203/rs.3.rs-10060294/v1)     | Survey of 56 autonomous research systems on seven axes; only 4 gate paper-level claims before release             |
 | Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime | [DOI](https://doi.org/10.20944/preprints202603.1756.v2) | Control, agency, and runtime (CAR) view of the agent harness, with an audit of 63 works and HarnessCard reporting |
+| AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline                             | [arXiv](https://arxiv.org/abs/2602.17607)               | Agents build and verify classical PDE solvers from plain language; lowest error on all 5 CodePDE tasks            |
 
 ### 📊 Benchmarks
 
