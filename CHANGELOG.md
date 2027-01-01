@@ -2,6 +2,10 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2027-01-01
+
+- Added [CoreMan](https://github.com/wxkingstar/CoreMan) to Emerging
+
 ## 2026-12-31
 
 - Added [FinHot MCP](https://github.com/wangdada8208/finhot-mcp) to Emerging
