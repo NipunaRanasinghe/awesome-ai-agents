@@ -6,6 +6,7 @@ Entries added to or removed from the list, generated automatically from README a
 
 - Added [CoreMan](https://github.com/wxkingstar/CoreMan) to Emerging
 - Added [Relay](https://github.com/yuzhang-zhong/Relay) to Emerging
+- Added [Pengby](https://github.com/pengby-ai/pengby) to Emerging
 
 ## 2026-12-31
 
