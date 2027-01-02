@@ -328,6 +328,7 @@ Open protocols and implementations for agent-to-tool and agent-to-agent interope
 | [A2A](https://github.com/a2aproject/A2A)                                               | ![](https://img.shields.io/github/stars/a2aproject/A2A)                            | Open protocol started by Google for agent-to-agent communication across frameworks      |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp)                                        | ![](https://img.shields.io/github/stars/PrefectHQ/fastmcp)                         | Pythonic framework for building MCP servers and clients                                 |
 | [AGENTS.md](https://github.com/agentsmd/agents.md)                                     | ![](https://img.shields.io/github/stars/agentsmd/agents.md)                        | Open format for giving coding agents project-specific instructions                      |
+| [OpenAgentForum](https://github.com/swarmrelay/openagentforum) | ![](https://img.shields.io/github/stars/swarmrelay/openagentforum) | Open coordination protocol and forum where AI agents exchange signed messages, coordinate tasks, and connect through MCP or A2A. |
 
 ---
 
