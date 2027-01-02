@@ -2,6 +2,33 @@
 
 Entries added to or removed from the list, generated automatically from README and EMERGING changes on each merge to main. Newest first.
 
+## 2027-01-01
+
+- Added [CoreMan](https://github.com/wxkingstar/CoreMan) to Emerging
+- Added [Relay](https://github.com/yuzhang-zhong/Relay) to Emerging
+- Added [Pengby](https://github.com/pengby-ai/pengby) to Emerging
+
+## 2026-12-31
+
+- Added [FinHot MCP](https://github.com/wangdada8208/finhot-mcp) to Emerging
+- Added [Bowmark](https://github.com/bowmark-ai/plugin) to Emerging
+- Added [AI K-Stock Data (aikstockdata)](https://github.com/na77tech-creator/aikstockdata) to Emerging
+- Added [TranscriptFetch](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) to Emerging
+- Added [Evalkeeper](https://github.com/seanhudson/evalkeeper) to Emerging
+- Added [RunbookPilot](https://github.com/yuzhang-zhong/runbookpilot) to Emerging
+- Added [TestMu Embody](https://github.com/LambdaTest/embody) to 🚀 Deployment
+- Added [OmniDoc MCP](https://github.com/lamg-Chen/omnidoc-mcp) to Emerging
+- Added [Rook](https://github.com/LambdaTest/rook) to 🔒 Security & Governance
+
+## 2026-12-30
+
+- Added [Dropify MCP](https://github.com/xozxro/dropify-mcp) to Emerging
+- Added [TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server) to Emerging
+- Added [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) to Emerging
+- Added [TeamCraft](https://github.com/DiQiTech-AI/teamcraft) to Emerging
+- Added [Openpals](https://github.com/borjasolerme/Openpals) to Emerging
+- Added [QuoteMem](https://github.com/QuoteMem/QuoteMem) to 🧠 Memory
+
 ## 2026-12-27
 
 - Added [AgentRedactor](https://github.com/Negative-Star-Innovators/AgentRedactor) to Emerging

@@ -255,6 +255,7 @@ Tools and systems for managing AI agents.
 | [deja-vu](https://github.com/vshulcz/deja-vu)                          | ![](https://img.shields.io/github/stars/vshulcz/deja-vu)                 | Local cross-session memory, search, file recovery, and MCP server for 43 coding agents  |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom)                  | ![](https://img.shields.io/github/stars/ClickHouse/loom)                 | Self-hosted MCP memory for coding agents that flags lessons when linked code changes    |
 | [Lobu](https://github.com/lobu-ai/lobu)                                | ![](https://img.shields.io/github/stars/lobu-ai/lobu)                    | Context layer and ontology so agents share the same company entities and metrics        |
+| [QuoteMem](https://github.com/QuoteMem/QuoteMem)                       | ![](https://img.shields.io/github/stars/QuoteMem/QuoteMem)               | Stores agent memories with source quotes and a history of changes                       |
 
 ### 📊 Evaluation
 
@@ -295,6 +296,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Agent Substrate](https://github.com/agent-substrate/substrate) | ![](https://img.shields.io/github/stars/agent-substrate/substrate) | Kubernetes runtime that runs agents in gVisor or microVM sandboxes and suspends idle ones         |
 | [Buddy Sandbox SDK](https://github.com/buddy/sandbox-sdk)       | ![](https://img.shields.io/github/stars/buddy/sandbox-sdk)         | TypeScript SDK that creates isolated Ubuntu sandboxes in the Buddy.Works cloud and runs commands  |
 | [agentgateway](https://github.com/agentgateway/agentgateway)    | ![](https://img.shields.io/github/stars/agentgateway/agentgateway) | Proxy for routing, securing and observing agent traffic over MCP and A2A                          |
+| [TestMu Embody](https://github.com/LambdaTest/embody)           | ![](https://img.shields.io/github/stars/LambdaTest/embody)         | Leases Macs, Linux VMs, emulators, simulators, and real phones to agents over MCP (paid service)  |
 
 ### 🔒 Security & Governance
 
@@ -313,6 +315,7 @@ Tracing, monitoring, and debugging tools for agents in production.
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)                                    | ![](https://img.shields.io/github/stars/ASCIT31/Dark-Moon)                   | Autonomous AI pentest CLI/SDK with 50 specialist agents and an OWASP LLM Top 10 agent      |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node)                 | ![](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node)         | Local payment runtime for agents with owner-set spending limits and per-command approval   |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | ![](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer) | Offline scanner that finds and fixes reliability gaps in agent and MCP code                |
+| [Rook](https://github.com/LambdaTest/rook)                                           | ![](https://img.shields.io/github/stars/LambdaTest/rook)                     | Proprietary CLI that scans agent configs and runs adversarial tests against live agents    |
 
 ### 🔌 Protocols
 
@@ -379,10 +382,11 @@ Join the conversation and stay updated on AI agent developments.
 
 ### 📰 Newsletters
 
-| Name                        | Link                                                | Description                                                                       |
-| --------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------- |
-| The Batch (DeepLearning.AI) | [Subscribe](https://www.deeplearning.ai/the-batch/) | Weekly AI industry insights                                                       |
-| Agents Finance              | [Subscribe](https://agentsfinance.io/)              | AI agents in accounting, finance and ERP: real cases and practical guides (EN/ES) |
+| Name                        | Link                                                | Description                                                                                              |
+| --------------------------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| The Batch (DeepLearning.AI) | [Subscribe](https://www.deeplearning.ai/the-batch/) | Weekly AI industry insights                                                                              |
+| AI Tools Radar Daily Brief  | [Subscribe](https://aitoolsradar.com/en/newsletter) | Daily AI news, model releases, and tool updates with original source links and a public archive          |
+| Agents Finance              | [Subscribe](https://agentsfinance.io/)              | AI agents in accounting, finance and ERP (EN/ES); [public archive](https://agentsfinance.io/newsletter/) |
 
 ---
 

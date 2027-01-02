@@ -1,0 +1,46 @@
+name: Project data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "00 05 * * 1"
+  push:
+    branches: [main]
+    paths: [README.md, EMERGING.md, .github/scripts/update_project_data.py]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update resources/data/projects.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update_project_data.py
+
+      - name: Commit and push
+        run: |
+          if [ -z "$(git status --porcelain resources/data/projects.json)" ]; then
+            echo "No project data changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resources/data/projects.json
+          git commit -m "Update project data"
+          # Retry when another workflow pushes to main between the pull and the push.
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
